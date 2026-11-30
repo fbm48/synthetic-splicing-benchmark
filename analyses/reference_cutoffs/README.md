@@ -24,3 +24,18 @@ Rscript run_fold_recovery_13.R results/fold_recovery_13
 
 Preflight validates the inputs and writes no results. For the full analysis,
 choose a new or empty output directory.
+
+## Export Additional file 2
+
+Install `openpyxl` in your Python environment. From this directory, run:
+
+```bash
+python3 -m pip install openpyxl
+python3 build_Additional_file_2_FigS18_13outputs.py \
+  --results-dir "/path/to/completed_cv_run" \
+  --folds CV_fold_assignments.tsv \
+  --output Additional_file_2_FigS18_13outputs.xlsx
+```
+
+Use the directory containing the fold-level and summary TSVs from the
+completed R analysis.
