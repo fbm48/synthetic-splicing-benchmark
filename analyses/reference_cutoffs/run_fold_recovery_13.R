@@ -34,7 +34,10 @@ script_arg <- grep("^--file=",commandArgs(),value=TRUE)
 script_dir <- if(length(script_arg))dirname(normalizePath(sub("^--file=","",script_arg[1]))) else getwd()
 FOLD_FILE <- file.path(script_dir,"CV_fold_assignments.tsv")
 OUTDIR <- if(length(positional))positional[1] else file.path("results",paste0("fold_recovery_13_",format(Sys.time(),"%Y%m%d_%H%M%S")))
-ROOT <- "/home/fbellido/eddie/SPLICING_PREDICTION/BENCHMARK/GFP6138/REAL_HOMOGENEIZATION"
+ROOT <- Sys.getenv("DATA_ROOT")
+if (!nzchar(ROOT) || !dir.exists(ROOT)) {
+    stop("Set DATA_ROOT to the directory containing the harmonised donor and acceptor tables.")
+}
 
 fold_ids <- 1:5
 expected_constructs <- 3125L
