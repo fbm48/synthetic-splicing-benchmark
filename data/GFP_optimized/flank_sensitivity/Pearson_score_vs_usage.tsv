@@ -1,0 +1,9 @@
+Predictor	Site_type	Condition	N_positions	Pearson_r
+AlphaGenome (Raw)	Donor	Original N padding	147014	0.579105391913608
+AlphaGenome (Raw)	Donor	Real flanks	147014	0.550821374664121
+SpliceTransformer	Donor	Original N padding	147014	0.721597870682055
+SpliceTransformer	Donor	Real flanks	147014	0.679654281757816
+AlphaGenome (Raw)	Acceptor	Original N padding	229387	0.627754724794203
+AlphaGenome (Raw)	Acceptor	Real flanks	229387	0.637680518321798
+SpliceTransformer	Acceptor	Original N padding	229387	0.648493216598004
+SpliceTransformer	Acceptor	Real flanks	229387	0.632479205447966
