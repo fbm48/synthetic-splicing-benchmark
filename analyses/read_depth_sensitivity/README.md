@@ -73,3 +73,30 @@ thresholds valid under all three read filters for that site and predictor.
 
 Outputs include the full PR-AUC table, rankings, input and threshold audits,
 and PDF and PNG panels.
+
+## Pearson correlation panel
+
+The [Pearson workflow](compare_read_depth_pearson.py) uses the same data.
+It pools compatible positions within each site type and read cutoff,
+including positions with zero measured usage. Each predictor's Pearson
+correlation uses its own finite score–usage pairs and the original signed
+scores. Ranks use unrounded correlations in descending order, with
+minimum ranks for exact ties. Heatmap rows follow the 50-read ranking
+separately for donors and acceptors.
+
+Run from the repository root with Python 3, NumPy, pandas and Matplotlib.
+
+```bash
+(
+  set -euo pipefail
+  run_dir=$(mktemp -d)
+  mkdir -p "$run_dir/mpl-cache"
+  MPLCONFIGDIR="$run_dir/mpl-cache" MPLBACKEND=Agg \
+    python3 analyses/read_depth_sensitivity/compare_read_depth_pearson.py \
+    data/GFP_optimized "$run_dir"
+)
+```
+
+The script compares all 78 correlations against the archived reference
+with an absolute tolerance of 1e-12 and checks ranks and counts exactly.
+It writes a TSV and a redrawn PDF and PNG of the panel.
