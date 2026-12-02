@@ -16,7 +16,7 @@ Run these commands from the repository root.
 (
   set -euo pipefail
   analysis_dir="$PWD/analyses/context_sensitivity/alphagenome"
-  data_dir="$PWD/data/GFP_optimized/alphagenome_context"
+  data_dir="$PWD/data/GFP_optimized/context_sensitivity/alphagenome"
   run_dir=$(mktemp -d)
 
   (cd "$data_dir" && sha256sum -c SHA256SUMS.txt)
@@ -34,7 +34,7 @@ Run these commands from the repository root.
 )
 ```
 
-The four context directories under `data/GFP_optimized/alphagenome_context/`
+The four context directories under `data/GFP_optimized/context_sensitivity/alphagenome/`
 each contain two aligned score tables and one reference PR-AUC table in
 `position_pr_auc/`. The aligned tables contain 147,014 donor and 229,387
 acceptor positions from the same 3,125 constructs at each input length.

@@ -15,7 +15,7 @@ Matplotlib, pandas and Pillow. From the repository root, run:
 (
   set -euo pipefail
   scripts="$PWD/analyses/context_sensitivity/openspliceai"
-  data_dir="$PWD/data/GFP_optimized/openspliceai_context"
+  data_dir="$PWD/data/GFP_optimized/context_sensitivity/openspliceai"
   run_dir=$(mktemp -d)
   mkdir -p "$run_dir/inputs" "$run_dir/mpl-cache"
 
