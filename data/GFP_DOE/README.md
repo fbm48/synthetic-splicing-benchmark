@@ -14,4 +14,13 @@ tables while keeping the compressed copies:
     sha256sum -c SHA256SUMS.txt
     gzip -dk Don.combined_output.tsv.gz Acc.combined_output.tsv.gz
 
-The 189-construct GAM analysis uses a subset of this reference library.
+## Construct selection for GAM calibration
+
+`BC_reads.tsv` records the read count for each construct. Of the 195
+reference constructs, 190 had at least 50 reads. The five below this
+threshold were `GFP02.01` (22), `GFP02.06` (47), `GFP825` (37),
+`GFP845` (49), and `GFP861` (49). `GFP02.47` had 281 reads and was
+excluded from the final GAM analysis, leaving 189 constructs.
+
+The `gam_inputs/` directory contains the exact donor and acceptor
+tables used by the final GAM, with 8,413 and 12,671 rows, respectively.
