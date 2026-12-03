@@ -4,6 +4,8 @@ This script reproduces Supplementary Figures 10 and 11 from the reviewed
 multinomial GAM predictions for GFP_optimized (3,125 constructs) and GFP_DOE
 (189 constructs). It uses saved probability grids and does not refit the GAMs.
 
+For a new GFP_DOE fit, see the [DoE model refit workflow](doe_refit/README.md).
+
 ## Inputs
 
 - **GFP_optimized GAM directory.** Include `full_GFP3125_Donor/`,
