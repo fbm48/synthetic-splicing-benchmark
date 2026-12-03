@@ -25,14 +25,15 @@ panels (TIFF, PNG and PDF). Each `ROC_AUC_values_*_WITH_PANGOLIN.tsv` reports th
 AUC and the number of evaluated positive, negative and excluded positions for
 all 13 predictor outputs at the four thresholds.
 
-## Supplementary Figure 4B
+## Figure 3A and Supplementary Figure 4B — precision–recall curves
 
 The donor and acceptor precision–recall curves use the same input tables and
 four thresholds. PR-AUC is the integral (`auc.integral`) returned by
 `PRROC::pr.curve`. Each predictor uses positions with finite scores and
 measured usage. Higher scores indicate stronger evidence, and Pangolin zeros
 are retained. The four-threshold panels correspond to Supplementary Figure 4B.
-Figure 3A shows the 0.05 and 0.50 thresholds.
+Figure 3A uses the curves at 0.05 and 0.50 from the same analysis.
+The launcher exports the four-threshold layout.
 
 With Bash, gzip, Python 3 and R with PRROC, tidyverse and patchwork installed, run from
 the repository root.
@@ -57,3 +58,32 @@ PR-AUCs with the archived 50-read results using an absolute tolerance of
 counts, direction and status must match exactly. The Eddie run reproduced
 the donor and acceptor PR-AUCs with maximum absolute differences of
 `1.8159e-14` and `6e-16`, respectively.
+
+## Figure 3B — PR-AUC across splice-site usage thresholds
+
+The original script calculates donor and acceptor PR-AUC on the same
+position tables from 0.00 to 0.99 in increments of 0.01. It uses observed
+usage strictly above the threshold to define positives and computes
+each predictor's mean over its valid thresholds. It writes the separate
+donor and acceptor plot components used in Figure 3B, together with the
+full threshold audits, predictor summaries and input audits.
+
+Run from the repository root with Bash, gzip, Python 3.9 or later, and R
+with PRROC, tidyverse and readr installed.
+
+```bash
+run_dir=$(mktemp -d)
+bash analyses/site_classification/reproduce_figure_3b.sh "$run_dir/figure"
+python3 analyses/site_classification/verify_figure_3b.py "$run_dir/figure"
+```
+
+The original Figure 3B threshold audits match the archived 50-read subset
+of [the read-depth analysis](../read_depth_sensitivity/PR_AUC_all_thresholds.tsv).
+The verifier uses that table for the full grid and the included originals
+for the predictor summaries and input audits. Input audit fields are
+compared exactly after reducing the source path to its basename. Numeric
+results are compared with absolute or relative tolerance of `1e-12`.
+The absolute PR-AUC tolerance is divided by prevalence for the
+PR-AUC-to-prevalence ratio and averaged across valid thresholds for the
+mean ratio. This accounts for the amplification of small PR-AUC differences
+when prevalence is low.

@@ -1,0 +1,2 @@
+Site_type	Input_file	Rows	Constructs	Position_min	Position_max	Duplicate_keys	Usage_min	Usage_max	Predictors_requested	Threshold_min	Threshold_max	Threshold_increment	Threshold_count	Evaluation	Score_orientation	Data_driven_reversal
+Acceptor	Acceptor_merged_splicing_with_acceptor_AG.BESTBC_ONLYAG_pos71-1027_reads50_AGshift.tsv	229387	3125	77	1011	0	0	0.985251	13	0	0.99	0.01	100	pairwise complete observations per predictor	fixed a priori; higher score means stronger evidence	FALSE

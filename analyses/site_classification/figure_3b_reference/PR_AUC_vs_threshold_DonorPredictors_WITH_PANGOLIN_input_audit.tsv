@@ -1,0 +1,2 @@
+Site_type	Input_file	Rows	Constructs	Position_min	Position_max	Duplicate_keys	Usage_min	Usage_max	Predictors_requested	Threshold_min	Threshold_max	Threshold_increment	Threshold_count	Evaluation	Score_orientation	Data_driven_reversal
+Donor	Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv	147014	3125	63	949	0	0	0.988201	13	0	0.99	0.01	100	pairwise complete observations per predictor	fixed a priori; higher score means stronger evidence	FALSE
