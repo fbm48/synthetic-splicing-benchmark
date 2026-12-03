@@ -10,28 +10,47 @@ multinomial GAM predictions for GFP_optimized (3,125 constructs) and GFP_DOE
   `full_GFP3125_Acceptor/` and `rescue_GFP3125_Acceptor_AGU/`.
 - **GFP_DOE run directory.** Include `full_DoE_Donor/`, `full_DoE_Acceptor/`,
   `rescue_DoE_Acceptor_AGU/` and `DoE189_input_manifest.tsv`.
-- **Corrected GFP_DOE input tables.** If you have relocated the tables listed in
-  the run manifest, put them under `DONOR/` and `ACCEPTOR/` within one input
-  directory, keeping their original filenames. The script verifies their MD5
-  checksums against the manifest.
+- **Corrected GFP_DOE input tables.** The exact files used by the
+  189-construct run are archived in
+  [`data/GFP_DOE/gam_inputs/`](../../data/GFP_DOE/gam_inputs/).
+  The [GFP_DOE data README](../../data/GFP_DOE/README.md) documents the
+  read-count filter and the exclusion of `GFP02.47`.
 
 Keep the probability grids, fit metadata and audit files in the corresponding
 run directories. The rescue directories also need their selection records,
 selected variant subdirectories and the GFP_DOE pairwise comparison table.
-The run directories and input tables are required separately from this script.
-Download links for these inputs are pending.
+The saved run directories, including `DoE189_input_manifest.tsv`, are
+required separately.
 
 ## Run
 
 Use R with `ggplot2`, `patchwork`, `readr` and `scales` installed.
-From this directory, run the following command with a new output path.
+Run from the repository root. Replace the three example paths with the saved
+run directories and a new output path.
 
 ```bash
-Rscript assemble_multinomial_GFP3125_vs_DoE189_readableAxes.R \
-  /path/to/doe189_run \
-  /path/to/gfp3125_gam_directory \
-  /path/to/new_figure_directory \
-  /path/to/doe189_input_directory
+(
+  set -euo pipefail
+  repo_dir="$PWD"
+  data_dir="$repo_dir/data/GFP_DOE"
+  doe_inputs=$(mktemp -d)
+
+  (cd "$data_dir" && sha256sum -c SHA256SUMS.txt)
+  for site in Donor Acceptor; do
+    mkdir -p "$doe_inputs/${site^^}"
+    for file in "$data_dir/gam_inputs"/"${site}"_*.tsv.gz; do
+      name=${file##*/}
+      gzip -dc -- "$file" > "$doe_inputs/${site^^}/${name%.gz}"
+    done
+  done
+
+  Rscript --vanilla \
+    "$repo_dir/analyses/gam_calibration/assemble_multinomial_GFP3125_vs_DoE189_readableAxes.R" \
+    /path/to/doe189_run \
+    /path/to/gfp3125_gam_directory \
+    /path/to/new_figure_directory \
+    "$doe_inputs"
+)
 ```
 
 The fourth argument is optional when the input paths in the run manifest are
