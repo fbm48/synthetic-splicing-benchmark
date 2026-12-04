@@ -1,0 +1,105 @@
+Predictor	Method	Input_column	Pearson_r	N_pairs	N_excluded	Status	Reason	Rank_within_predictor	Rank_all_combinations
+AlphaGenome (Raw)	ArithmPaired	AlphaGenome (Raw) | ArithmPaired	0.7975220309270397	3125	0	VALID		1	2
+AlphaGenome (Raw)	GeomPaired	AlphaGenome (Raw) | GeomPaired	0.7926962676883947	3125	0	VALID		2	3
+AlphaGenome (Raw)	SumMaxD&A	AlphaGenome (Raw) | SumBestD&A	0.7906357785161766	3125	0	VALID		3	4
+AlphaGenome (Raw)	MaxDonor	AlphaGenome (Raw) | MaxDonor	0.7355506956656968	3125	0	VALID		4	10
+AlphaGenome (Raw)	SumAllD&As	AlphaGenome (Raw) | SumAllD&As	0.7293963587921188	3125	0	VALID		5	11
+AlphaGenome (Raw)	SumAllAcceptors	AlphaGenome (Raw) | SumAllAcceptors	0.7100736969080849	3125	0	VALID		6	15
+AlphaGenome (Raw)	SumAllDonors	AlphaGenome (Raw) | SumAllDonors	0.6852762336935223	3125	0	VALID		7	20
+AlphaGenome (Raw)	MaxAcceptor	AlphaGenome (Raw) | MaxAcceptor	0.6490529927062085	3125	0	VALID		8	28
+AlphaGenome (Usage)	GeomPaired	AlphaGenome (Usage) | GeomPaired	0.6538060772396579	3125	0	VALID		1	26
+AlphaGenome (Usage)	SumAllD&As	AlphaGenome (Usage) | SumAllD&As	0.6227926744505032	3125	0	VALID		2	32
+AlphaGenome (Usage)	SumAllDonors	AlphaGenome (Usage) | SumAllDonors	0.5824721161087182	3125	0	VALID		3	36
+AlphaGenome (Usage)	ArithmPaired	AlphaGenome (Usage) | ArithmPaired	0.5715022193745689	3125	0	VALID		4	38
+AlphaGenome (Usage)	SumMaxD&A	AlphaGenome (Usage) | SumBestD&A	0.5708329080390914	3125	0	VALID		5	39
+AlphaGenome (Usage)	SumAllAcceptors	AlphaGenome (Usage) | SumAllAcceptors	0.5522493352636498	3125	0	VALID		6	40
+AlphaGenome (Usage)	MaxAcceptor	AlphaGenome (Usage) | MaxAcceptor	0.5333657149106419	3125	0	VALID		7	42
+AlphaGenome (Usage)	MaxDonor	AlphaGenome (Usage) | MaxDonor	0.44371148735772786	3125	0	VALID		8	45
+GeneSplicer	SumAllD&As	GeneSplicer | SumAllD&As	0.23756927685045914	3125	0	VALID		1	67
+GeneSplicer	SumAllDonors	GeneSplicer | SumAllDonors	0.22786674144306865	3125	0	VALID		2	69
+GeneSplicer	ArithmPaired	GeneSplicer | ArithmPaired	0.22525767241667655	3125	0	VALID		3	70
+GeneSplicer	MaxDonor	GeneSplicer | MaxDonor	0.19431498247498644	3125	0	VALID		4	74
+GeneSplicer	SumMaxD&A	GeneSplicer | SumBestD&A	0.14496731297945847	3125	0	VALID		5	77
+GeneSplicer	GeomPaired	GeneSplicer | GeomPaired	0.13968252341112586	3125	0	VALID		6	78
+GeneSplicer	SumAllAcceptors	GeneSplicer | SumAllAcceptors	0.08302597916398843	3125	0	VALID		7	86
+GeneSplicer	MaxAcceptor	GeneSplicer | MaxAcceptor	0.06648159528467301	3125	0	VALID		8	89
+MaxEntScan	MaxDonor	MaxEntScan | MaxDonor	0.32489816166928887	3125	0	VALID		1	56
+MaxEntScan	ArithmPaired	MaxEntScan | ArithmPaired	0.2902671361007253	3125	0	VALID		2	57
+MaxEntScan	GeomPaired	MaxEntScan | GeomPaired	0.28667942963499443	3125	0	VALID		3	58
+MaxEntScan	SumMaxD&A	MaxEntScan | SumBestD&A	0.28465059829395956	3125	0	VALID		4	59
+MaxEntScan	MaxAcceptor	MaxEntScan | MaxAcceptor	0.08509111009425059	3125	0	VALID		5	85
+MaxEntScan	SumAllDonors	MaxEntScan | SumAllDonors	0.052056715097635875	3125	0	VALID		6	92
+MaxEntScan	SumAllD&As	MaxEntScan | SumAllD&As	-0.005943958404068857	3125	0	VALID		7	98
+MaxEntScan	SumAllAcceptors	MaxEntScan | SumAllAcceptors	-0.05778688138515211	3125	0	VALID		8	102
+NNSplice	ArithmPaired	NNSplice | ArithmPaired	0.25198208137543865	3125	0	VALID		1	63
+NNSplice	GeomPaired	NNSplice | GeomPaired	0.24914991762455518	3125	0	VALID		2	64
+NNSplice	SumAllD&As	NNSplice | SumAllD&As	0.11414334820619744	3125	0	VALID		3	79
+NNSplice	SumMaxD&A	NNSplice | SumBestD&A	0.10761619368344215	3125	0	VALID		4	80
+NNSplice	SumAllDonors	NNSplice | SumAllDonors	0.10693850716784949	3125	0	VALID		5	81
+NNSplice	MaxDonor	NNSplice | MaxDonor	0.08811651603342757	3125	0	VALID		6	83
+NNSplice	MaxAcceptor	NNSplice | MaxAcceptor	0.07889005806264003	3125	0	VALID		7	87
+NNSplice	SumAllAcceptors	NNSplice | SumAllAcceptors	0.04148693116140247	3125	0	VALID		8	94
+OpenSpliceAI	SumAllDonors	OpenspliceAI | SumAllDonors	0.3838232384788464	3125	0	VALID		1	47
+OpenSpliceAI	MaxDonor	OpenspliceAI | MaxDonor	0.37529279391427256	3125	0	VALID		2	48
+OpenSpliceAI	SumAllD&As	OpenspliceAI | SumAllD&As	0.3698131941682588	3125	0	VALID		3	49
+OpenSpliceAI	SumMaxD&A	OpenspliceAI | SumBestD&A	0.3629360739888769	3125	0	VALID		4	50
+OpenSpliceAI	ArithmPaired	OpenspliceAI | ArithmPaired	0.3628386215891766	3125	0	VALID		5	51
+OpenSpliceAI	GeomPaired	OpenspliceAI | GeomPaired	0.3568561273554605	3125	0	VALID		6	52
+OpenSpliceAI	SumAllAcceptors	OpenspliceAI | SumAllAcceptors	0.34242261792269824	3125	0	VALID		7	53
+OpenSpliceAI	MaxAcceptor	OpenspliceAI | MaxAcceptor	0.33635462420226625	3125	0	VALID		8	54
+PSSM	ArithmPaired	PSSM | ArithmPaired	0.27265525867503604	3125	0	VALID		1	60
+PSSM	GeomPaired	PSSM | GeomPaired	0.2684809300506257	3125	0	VALID		2	61
+PSSM	MaxDonor	PSSM | MaxDonor	0.2580693561023957	3125	0	VALID		3	62
+PSSM	SumMaxD&A	PSSM | SumBestD&A	0.19527482713038152	3125	0	VALID		4	73
+PSSM	SumAllDonors	PSSM | SumAllDonors	0.04139149729140819	3125	0	VALID		5	95
+PSSM	MaxAcceptor	PSSM | MaxAcceptor	0.004401553381240185	3125	0	VALID		6	96
+PSSM	SumAllD&As	PSSM | SumAllD&As	-0.007820429474719517	3125	0	VALID		7	99
+PSSM	SumAllAcceptors	PSSM | SumAllAcceptors	-0.05983897014714009	3125	0	VALID		8	103
+Pangolin (Raw)	GeomPaired	Pangolin (Raw) | GeomPaired	0.8155171664203283	3125	0	VALID		1	1
+Pangolin (Raw)	SumAllAcceptors	Pangolin (Raw) | SumAllAcceptors	0.7779445701696729	3125	0	VALID		2	5
+Pangolin (Raw)	SumAllD&As	Pangolin (Raw) | SumAllD&As	0.7733318943684763	3125	0	VALID		3	6
+Pangolin (Raw)	MaxAcceptor	Pangolin (Raw) | MaxAcceptor	0.759004742260428	3125	0	VALID		4	7
+Pangolin (Raw)	ArithmPaired	Pangolin (Raw) | ArithmPaired	0.7001198321126534	3125	0	VALID		5	16
+Pangolin (Raw)	SumMaxD&A	Pangolin (Raw) | SumBestD&A	0.687573004113295	3125	0	VALID		6	18
+Pangolin (Raw)	SumAllDonors	Pangolin (Raw) | SumAllDonors	0.648734007320044	3125	0	VALID		7	29
+Pangolin (Raw)	MaxDonor	Pangolin (Raw) | MaxDonor	0.32687432293105223	3125	0	VALID		8	55
+Pangolin (Usage)	SumAllD&As	Pangolin (Usage) | SumAllD&As	0.695535380844781	3125	0	VALID		1	17
+Pangolin (Usage)	GeomPaired	Pangolin (Usage) | GeomPaired	0.6845478501263607	3125	0	VALID		2	21
+Pangolin (Usage)	SumAllDonors	Pangolin (Usage) | SumAllDonors	0.6635744210388366	3125	0	VALID		3	24
+Pangolin (Usage)	SumAllAcceptors	Pangolin (Usage) | SumAllAcceptors	0.6610061729119944	3125	0	VALID		4	25
+Pangolin (Usage)	MaxAcceptor	Pangolin (Usage) | MaxAcceptor	0.6406668899288521	3125	0	VALID		5	30
+Pangolin (Usage)	SumMaxD&A	Pangolin (Usage) | SumBestD&A	0.5998386564205284	3125	0	VALID		6	34
+Pangolin (Usage)	ArithmPaired	Pangolin (Usage) | ArithmPaired	0.5790528008722197	3125	0	VALID		7	37
+Pangolin (Usage)	MaxDonor	Pangolin (Usage) | MaxDonor	0.4750003879762641	3125	0	VALID		8	44
+SpliceAI	GeomPaired	SpliceAI | GeomPaired	0.6834368735531892	3125	0	VALID		1	22
+SpliceAI	ArithmPaired	SpliceAI | ArithmPaired	0.6701703666700325	3125	0	VALID		2	23
+SpliceAI	SumMaxD&A	SpliceAI | SumBestD&A	0.6338585928007762	3125	0	VALID		3	31
+SpliceAI	MaxAcceptor	SpliceAI | MaxAcceptor	0.617959051620659	3125	0	VALID		4	33
+SpliceAI	MaxDonor	SpliceAI | MaxDonor	0.5357836347904854	3125	0	VALID		5	41
+SpliceAI	SumAllAcceptors	SpliceAI | SumAllAcceptors	0.48164563051602616	3125	0	VALID		6	43
+SpliceAI	SumAllD&As	SpliceAI | SumAllD&As	0.3868703325629454	3125	0	VALID		7	46
+SpliceAI	SumAllDonors	SpliceAI | SumAllDonors	0.1972472137311045	3125	0	VALID		8	72
+SpliceFinder	ArithmPaired	SpliceFinder | ArithmPaired	0.23237930351568514	3125	0	VALID		1	68
+SpliceFinder	GeomPaired	SpliceFinder | GeomPaired	0.21914391383607787	3125	0	VALID		2	71
+SpliceFinder	SumAllDonors	SpliceFinder | SumAllDonors	0.09431845004991862	3125	0	VALID		3	82
+SpliceFinder	MaxAcceptor	SpliceFinder | MaxAcceptor	0.07044341354962165	3125	0	VALID		4	88
+SpliceFinder	SumAllD&As	SpliceFinder | SumAllD&As	0.05999538086333126	3125	0	VALID		5	90
+SpliceFinder	SumMaxD&A	SpliceFinder | SumBestD&A	0.05814483727547263	3125	0	VALID		6	91
+SpliceFinder	MaxDonor	SpliceFinder | MaxDonor	0.04187376264439325	3125	0	VALID		7	93
+SpliceFinder	SumAllAcceptors	SpliceFinder | SumAllAcceptors	-0.03231897184513393	3125	0	VALID		8	100
+SpliceTransformer	MaxDonor	SpliceTransformer | MaxDonor	0.7461211347827871	3125	0	VALID		1	8
+SpliceTransformer	SumAllDonors	SpliceTransformer | SumAllDonors	0.7386742617125243	3125	0	VALID		2	9
+SpliceTransformer	SumAllD&As	SpliceTransformer | SumAllD&As	0.7250033787241996	3125	0	VALID		3	12
+SpliceTransformer	ArithmPaired	SpliceTransformer | ArithmPaired	0.721605721440356	3125	0	VALID		4	13
+SpliceTransformer	SumMaxD&A	SpliceTransformer | SumBestD&A	0.7214915233396213	3125	0	VALID		5	14
+SpliceTransformer	GeomPaired	SpliceTransformer | GeomPaired	0.6864610340407961	3125	0	VALID		6	19
+SpliceTransformer	SumAllAcceptors	SpliceTransformer | SumAllAcceptors	0.649627701368595	3125	0	VALID		7	27
+SpliceTransformer	MaxAcceptor	SpliceTransformer | MaxAcceptor	0.5985665143503385	3125	0	VALID		8	35
+Spliceator	ArithmPaired	Spliceator | ArithmPaired	0.24829158879305807	3125	0	VALID		1	65
+Spliceator	GeomPaired	Spliceator | GeomPaired	0.24287919440245873	3125	0	VALID		2	66
+Spliceator	SumMaxD&A	Spliceator | SumBestD&A	0.17504698430051815	3125	0	VALID		3	75
+Spliceator	MaxAcceptor	Spliceator | MaxAcceptor	0.1657758020947292	3125	0	VALID		4	76
+Spliceator	MaxDonor	Spliceator | MaxDonor	0.08721021734154157	3125	0	VALID		5	84
+Spliceator	SumAllDonors	Spliceator | SumAllDonors	-0.0018401420286106986	3125	0	VALID		6	97
+Spliceator	SumAllD&As	Spliceator | SumAllD&As	-0.04117370707847603	3125	0	VALID		7	101
+Spliceator	SumAllAcceptors	Spliceator | SumAllAcceptors	-0.07289862230243283	3125	0	VALID		8	104

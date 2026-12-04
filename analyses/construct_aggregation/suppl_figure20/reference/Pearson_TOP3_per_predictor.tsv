@@ -1,0 +1,40 @@
+Predictor	Method	Input_column	Pearson_r	N_pairs	N_excluded	Status	Reason	Rank_within_predictor	Rank_all_combinations	Selection_order	Rank_in_displayed_set
+Pangolin (Raw)	GeomPaired	Pangolin (Raw) | GeomPaired	0.8155171664203283	3125	0	VALID		1	1	1	1
+AlphaGenome (Raw)	ArithmPaired	AlphaGenome (Raw) | ArithmPaired	0.7975220309270397	3125	0	VALID		1	2	1	2
+AlphaGenome (Raw)	GeomPaired	AlphaGenome (Raw) | GeomPaired	0.7926962676883947	3125	0	VALID		2	3	2	3
+AlphaGenome (Raw)	SumMaxD&A	AlphaGenome (Raw) | SumBestD&A	0.7906357785161766	3125	0	VALID		3	4	3	4
+Pangolin (Raw)	SumAllAcceptors	Pangolin (Raw) | SumAllAcceptors	0.7779445701696729	3125	0	VALID		2	5	2	5
+Pangolin (Raw)	SumAllD&As	Pangolin (Raw) | SumAllD&As	0.7733318943684763	3125	0	VALID		3	6	3	6
+SpliceTransformer	MaxDonor	SpliceTransformer | MaxDonor	0.7461211347827871	3125	0	VALID		1	8	1	7
+SpliceTransformer	SumAllDonors	SpliceTransformer | SumAllDonors	0.7386742617125243	3125	0	VALID		2	9	2	8
+SpliceTransformer	SumAllD&As	SpliceTransformer | SumAllD&As	0.7250033787241996	3125	0	VALID		3	12	3	9
+Pangolin (Usage)	SumAllD&As	Pangolin (Usage) | SumAllD&As	0.695535380844781	3125	0	VALID		1	17	1	10
+Pangolin (Usage)	GeomPaired	Pangolin (Usage) | GeomPaired	0.6845478501263607	3125	0	VALID		2	21	2	11
+SpliceAI	GeomPaired	SpliceAI | GeomPaired	0.6834368735531892	3125	0	VALID		1	22	1	12
+SpliceAI	ArithmPaired	SpliceAI | ArithmPaired	0.6701703666700325	3125	0	VALID		2	23	2	13
+Pangolin (Usage)	SumAllDonors	Pangolin (Usage) | SumAllDonors	0.6635744210388366	3125	0	VALID		3	24	3	14
+AlphaGenome (Usage)	GeomPaired	AlphaGenome (Usage) | GeomPaired	0.6538060772396579	3125	0	VALID		1	26	1	15
+SpliceAI	SumMaxD&A	SpliceAI | SumBestD&A	0.6338585928007762	3125	0	VALID		3	31	3	16
+AlphaGenome (Usage)	SumAllD&As	AlphaGenome (Usage) | SumAllD&As	0.6227926744505032	3125	0	VALID		2	32	2	17
+AlphaGenome (Usage)	SumAllDonors	AlphaGenome (Usage) | SumAllDonors	0.5824721161087182	3125	0	VALID		3	36	3	18
+OpenSpliceAI	SumAllDonors	OpenspliceAI | SumAllDonors	0.3838232384788464	3125	0	VALID		1	47	1	19
+OpenSpliceAI	MaxDonor	OpenspliceAI | MaxDonor	0.37529279391427256	3125	0	VALID		2	48	2	20
+OpenSpliceAI	SumAllD&As	OpenspliceAI | SumAllD&As	0.3698131941682588	3125	0	VALID		3	49	3	21
+MaxEntScan	MaxDonor	MaxEntScan | MaxDonor	0.32489816166928887	3125	0	VALID		1	56	1	22
+MaxEntScan	ArithmPaired	MaxEntScan | ArithmPaired	0.2902671361007253	3125	0	VALID		2	57	2	23
+MaxEntScan	GeomPaired	MaxEntScan | GeomPaired	0.28667942963499443	3125	0	VALID		3	58	3	24
+PSSM	ArithmPaired	PSSM | ArithmPaired	0.27265525867503604	3125	0	VALID		1	60	1	25
+PSSM	GeomPaired	PSSM | GeomPaired	0.2684809300506257	3125	0	VALID		2	61	2	26
+PSSM	MaxDonor	PSSM | MaxDonor	0.2580693561023957	3125	0	VALID		3	62	3	27
+NNSplice	ArithmPaired	NNSplice | ArithmPaired	0.25198208137543865	3125	0	VALID		1	63	1	28
+NNSplice	GeomPaired	NNSplice | GeomPaired	0.24914991762455518	3125	0	VALID		2	64	2	29
+Spliceator	ArithmPaired	Spliceator | ArithmPaired	0.24829158879305807	3125	0	VALID		1	65	1	30
+Spliceator	GeomPaired	Spliceator | GeomPaired	0.24287919440245873	3125	0	VALID		2	66	2	31
+GeneSplicer	SumAllD&As	GeneSplicer | SumAllD&As	0.23756927685045914	3125	0	VALID		1	67	1	32
+SpliceFinder	ArithmPaired	SpliceFinder | ArithmPaired	0.23237930351568514	3125	0	VALID		1	68	1	33
+GeneSplicer	SumAllDonors	GeneSplicer | SumAllDonors	0.22786674144306865	3125	0	VALID		2	69	2	34
+GeneSplicer	ArithmPaired	GeneSplicer | ArithmPaired	0.22525767241667655	3125	0	VALID		3	70	3	35
+SpliceFinder	GeomPaired	SpliceFinder | GeomPaired	0.21914391383607787	3125	0	VALID		2	71	2	36
+Spliceator	SumMaxD&A	Spliceator | SumBestD&A	0.17504698430051815	3125	0	VALID		3	75	3	37
+NNSplice	SumAllD&As	NNSplice | SumAllD&As	0.11414334820619744	3125	0	VALID		3	79	3	38
+SpliceFinder	SumAllDonors	SpliceFinder | SumAllDonors	0.09431845004991862	3125	0	VALID		3	82	3	39

@@ -33,6 +33,7 @@ Figures 5B–D and Supplementary Figure 21 share the WIDE score matrix from the
 | 6 | Real flanking sequence versus N padding for AlphaGenome and SpliceTransformer | [Flank sensitivity](analyses/flank_sensitivity/README.md) |
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
+| 20 | Construct-level Pearson correlations across eight aggregation strategies | [Pearson correlation heatmap](analyses/construct_aggregation/suppl_figure20/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
 | 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
 | 25 | Observed splicing among the 25 lowest-scoring GFP constructs | [Top-25 construct prioritisation](analyses/construct_aggregation/suppl_figure25/README.md) |

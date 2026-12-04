@@ -1,0 +1,105 @@
+FullName	Predictor	Method
+NNSplice | MaxDonor	NNSplice	MaxDonor
+NNSplice | MaxAcceptor	NNSplice	MaxAcceptor
+NNSplice | SumAllDonors	NNSplice	SumAllDonors
+NNSplice | SumAllAcceptors	NNSplice	SumAllAcceptors
+NNSplice | SumAllD&As	NNSplice	SumAllD&As
+NNSplice | SumBestD&A	NNSplice	SumMaxD&A
+NNSplice | ArithmPaired	NNSplice	ArithmPaired
+NNSplice | GeomPaired	NNSplice	GeomPaired
+AlphaGenome (Raw) | MaxDonor	AlphaGenome (Raw)	MaxDonor
+AlphaGenome (Raw) | MaxAcceptor	AlphaGenome (Raw)	MaxAcceptor
+AlphaGenome (Raw) | SumAllDonors	AlphaGenome (Raw)	SumAllDonors
+AlphaGenome (Raw) | SumAllAcceptors	AlphaGenome (Raw)	SumAllAcceptors
+AlphaGenome (Raw) | SumAllD&As	AlphaGenome (Raw)	SumAllD&As
+AlphaGenome (Raw) | SumBestD&A	AlphaGenome (Raw)	SumMaxD&A
+AlphaGenome (Raw) | ArithmPaired	AlphaGenome (Raw)	ArithmPaired
+AlphaGenome (Raw) | GeomPaired	AlphaGenome (Raw)	GeomPaired
+AlphaGenome (Usage) | MaxDonor	AlphaGenome (Usage)	MaxDonor
+AlphaGenome (Usage) | MaxAcceptor	AlphaGenome (Usage)	MaxAcceptor
+AlphaGenome (Usage) | SumAllDonors	AlphaGenome (Usage)	SumAllDonors
+AlphaGenome (Usage) | SumAllAcceptors	AlphaGenome (Usage)	SumAllAcceptors
+AlphaGenome (Usage) | SumAllD&As	AlphaGenome (Usage)	SumAllD&As
+AlphaGenome (Usage) | SumBestD&A	AlphaGenome (Usage)	SumMaxD&A
+AlphaGenome (Usage) | ArithmPaired	AlphaGenome (Usage)	ArithmPaired
+AlphaGenome (Usage) | GeomPaired	AlphaGenome (Usage)	GeomPaired
+GeneSplicer | MaxDonor	GeneSplicer	MaxDonor
+GeneSplicer | MaxAcceptor	GeneSplicer	MaxAcceptor
+GeneSplicer | SumAllDonors	GeneSplicer	SumAllDonors
+GeneSplicer | SumAllAcceptors	GeneSplicer	SumAllAcceptors
+GeneSplicer | SumAllD&As	GeneSplicer	SumAllD&As
+GeneSplicer | SumBestD&A	GeneSplicer	SumMaxD&A
+GeneSplicer | ArithmPaired	GeneSplicer	ArithmPaired
+GeneSplicer | GeomPaired	GeneSplicer	GeomPaired
+MaxEntScan | MaxDonor	MaxEntScan	MaxDonor
+MaxEntScan | MaxAcceptor	MaxEntScan	MaxAcceptor
+MaxEntScan | SumAllDonors	MaxEntScan	SumAllDonors
+MaxEntScan | SumAllAcceptors	MaxEntScan	SumAllAcceptors
+MaxEntScan | SumAllD&As	MaxEntScan	SumAllD&As
+MaxEntScan | SumBestD&A	MaxEntScan	SumMaxD&A
+MaxEntScan | ArithmPaired	MaxEntScan	ArithmPaired
+MaxEntScan | GeomPaired	MaxEntScan	GeomPaired
+OpenspliceAI | MaxDonor	OpenSpliceAI	MaxDonor
+OpenspliceAI | MaxAcceptor	OpenSpliceAI	MaxAcceptor
+OpenspliceAI | SumAllDonors	OpenSpliceAI	SumAllDonors
+OpenspliceAI | SumAllAcceptors	OpenSpliceAI	SumAllAcceptors
+OpenspliceAI | SumAllD&As	OpenSpliceAI	SumAllD&As
+OpenspliceAI | SumBestD&A	OpenSpliceAI	SumMaxD&A
+OpenspliceAI | ArithmPaired	OpenSpliceAI	ArithmPaired
+OpenspliceAI | GeomPaired	OpenSpliceAI	GeomPaired
+PSSM | MaxDonor	PSSM	MaxDonor
+PSSM | MaxAcceptor	PSSM	MaxAcceptor
+PSSM | SumAllDonors	PSSM	SumAllDonors
+PSSM | SumAllAcceptors	PSSM	SumAllAcceptors
+PSSM | SumAllD&As	PSSM	SumAllD&As
+PSSM | SumBestD&A	PSSM	SumMaxD&A
+PSSM | ArithmPaired	PSSM	ArithmPaired
+PSSM | GeomPaired	PSSM	GeomPaired
+SpliceAI | MaxDonor	SpliceAI	MaxDonor
+SpliceAI | MaxAcceptor	SpliceAI	MaxAcceptor
+SpliceAI | SumAllDonors	SpliceAI	SumAllDonors
+SpliceAI | SumAllAcceptors	SpliceAI	SumAllAcceptors
+SpliceAI | SumAllD&As	SpliceAI	SumAllD&As
+SpliceAI | SumBestD&A	SpliceAI	SumMaxD&A
+SpliceAI | ArithmPaired	SpliceAI	ArithmPaired
+SpliceAI | GeomPaired	SpliceAI	GeomPaired
+Spliceator | MaxDonor	Spliceator	MaxDonor
+Spliceator | MaxAcceptor	Spliceator	MaxAcceptor
+Spliceator | SumAllDonors	Spliceator	SumAllDonors
+Spliceator | SumAllAcceptors	Spliceator	SumAllAcceptors
+Spliceator | SumAllD&As	Spliceator	SumAllD&As
+Spliceator | SumBestD&A	Spliceator	SumMaxD&A
+Spliceator | ArithmPaired	Spliceator	ArithmPaired
+Spliceator | GeomPaired	Spliceator	GeomPaired
+SpliceFinder | MaxDonor	SpliceFinder	MaxDonor
+SpliceFinder | MaxAcceptor	SpliceFinder	MaxAcceptor
+SpliceFinder | SumAllDonors	SpliceFinder	SumAllDonors
+SpliceFinder | SumAllAcceptors	SpliceFinder	SumAllAcceptors
+SpliceFinder | SumAllD&As	SpliceFinder	SumAllD&As
+SpliceFinder | SumBestD&A	SpliceFinder	SumMaxD&A
+SpliceFinder | ArithmPaired	SpliceFinder	ArithmPaired
+SpliceFinder | GeomPaired	SpliceFinder	GeomPaired
+SpliceTransformer | MaxDonor	SpliceTransformer	MaxDonor
+SpliceTransformer | MaxAcceptor	SpliceTransformer	MaxAcceptor
+SpliceTransformer | SumAllDonors	SpliceTransformer	SumAllDonors
+SpliceTransformer | SumAllAcceptors	SpliceTransformer	SumAllAcceptors
+SpliceTransformer | SumAllD&As	SpliceTransformer	SumAllD&As
+SpliceTransformer | SumBestD&A	SpliceTransformer	SumMaxD&A
+SpliceTransformer | ArithmPaired	SpliceTransformer	ArithmPaired
+SpliceTransformer | GeomPaired	SpliceTransformer	GeomPaired
+Pangolin (Raw) | MaxDonor	Pangolin (Raw)	MaxDonor
+Pangolin (Raw) | MaxAcceptor	Pangolin (Raw)	MaxAcceptor
+Pangolin (Raw) | SumAllDonors	Pangolin (Raw)	SumAllDonors
+Pangolin (Raw) | SumAllAcceptors	Pangolin (Raw)	SumAllAcceptors
+Pangolin (Raw) | SumAllD&As	Pangolin (Raw)	SumAllD&As
+Pangolin (Raw) | SumBestD&A	Pangolin (Raw)	SumMaxD&A
+Pangolin (Raw) | ArithmPaired	Pangolin (Raw)	ArithmPaired
+Pangolin (Raw) | GeomPaired	Pangolin (Raw)	GeomPaired
+Pangolin (Usage) | MaxDonor	Pangolin (Usage)	MaxDonor
+Pangolin (Usage) | MaxAcceptor	Pangolin (Usage)	MaxAcceptor
+Pangolin (Usage) | SumAllDonors	Pangolin (Usage)	SumAllDonors
+Pangolin (Usage) | SumAllAcceptors	Pangolin (Usage)	SumAllAcceptors
+Pangolin (Usage) | SumAllD&As	Pangolin (Usage)	SumAllD&As
+Pangolin (Usage) | SumBestD&A	Pangolin (Usage)	SumMaxD&A
+Pangolin (Usage) | ArithmPaired	Pangolin (Usage)	ArithmPaired
+Pangolin (Usage) | GeomPaired	Pangolin (Usage)	GeomPaired

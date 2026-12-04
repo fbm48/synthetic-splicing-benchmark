@@ -1,0 +1,17 @@
+Predictor	Method	Input_column	Pearson_r	N_pairs	N_excluded	Status	Reason	Rank_within_predictor	Rank_all_combinations
+Pangolin (Raw)	GeomPaired	Pangolin (Raw) | GeomPaired	0.8155171664203283	3125	0	VALID		1	1
+Pangolin (Raw)	SumAllAcceptors	Pangolin (Raw) | SumAllAcceptors	0.7779445701696729	3125	0	VALID		2	5
+Pangolin (Raw)	SumAllD&As	Pangolin (Raw) | SumAllD&As	0.7733318943684763	3125	0	VALID		3	6
+Pangolin (Raw)	MaxAcceptor	Pangolin (Raw) | MaxAcceptor	0.759004742260428	3125	0	VALID		4	7
+Pangolin (Raw)	ArithmPaired	Pangolin (Raw) | ArithmPaired	0.7001198321126534	3125	0	VALID		5	16
+Pangolin (Raw)	SumMaxD&A	Pangolin (Raw) | SumBestD&A	0.687573004113295	3125	0	VALID		6	18
+Pangolin (Raw)	SumAllDonors	Pangolin (Raw) | SumAllDonors	0.648734007320044	3125	0	VALID		7	29
+Pangolin (Raw)	MaxDonor	Pangolin (Raw) | MaxDonor	0.32687432293105223	3125	0	VALID		8	55
+Pangolin (Usage)	SumAllD&As	Pangolin (Usage) | SumAllD&As	0.695535380844781	3125	0	VALID		1	17
+Pangolin (Usage)	GeomPaired	Pangolin (Usage) | GeomPaired	0.6845478501263607	3125	0	VALID		2	21
+Pangolin (Usage)	SumAllDonors	Pangolin (Usage) | SumAllDonors	0.6635744210388366	3125	0	VALID		3	24
+Pangolin (Usage)	SumAllAcceptors	Pangolin (Usage) | SumAllAcceptors	0.6610061729119944	3125	0	VALID		4	25
+Pangolin (Usage)	MaxAcceptor	Pangolin (Usage) | MaxAcceptor	0.6406668899288521	3125	0	VALID		5	30
+Pangolin (Usage)	SumMaxD&A	Pangolin (Usage) | SumBestD&A	0.5998386564205284	3125	0	VALID		6	34
+Pangolin (Usage)	ArithmPaired	Pangolin (Usage) | ArithmPaired	0.5790528008722197	3125	0	VALID		7	37
+Pangolin (Usage)	MaxDonor	Pangolin (Usage) | MaxDonor	0.4750003879762641	3125	0	VALID		8	44
