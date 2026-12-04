@@ -71,7 +71,10 @@ analyse_predictor <- function(splicing, scores, predictor, threshold) {
     )
 
     if (status != "ok") {
-        return(list(stats = stats, curve = tibble()))
+        return(list(stats = stats, curve = tibble(
+            Threshold = double(), Predictor_raw = character(),
+            FPR = double(), TPR = double(), ROC_AUC = double()
+        )))
     }
 
     roc_object <- pROC::roc(
@@ -188,7 +191,8 @@ run_roc_analysis <- function(
         pretty_names,
         output_tsv,
         output_tiff,
-        allow_missing_predictors = character()
+        allow_missing_predictors = character(),
+        doe = FALSE
 ) {
     site <- match.arg(site)
 
@@ -223,6 +227,17 @@ run_roc_analysis <- function(
     if (anyNA(df$Sample) || any(trimws(df$Sample) == "") || anyNA(df$Position) ||
         anyDuplicated(df[c("Sample", "Position")]))
         stop("Missing or duplicate Sample/Position identifiers")
+
+    if (doe) {
+        if (nrow(readr::problems(df)) || !nrow(df))
+            stop("Expected a nonempty, well-formed GFP DoE input")
+        positions <- numeric_checked(df$Position, "Position")
+        if (any(!is.finite(positions) | positions != trunc(positions) |
+                positions < 21 | positions > 977))
+            stop("Expected integer positions in 21..977")
+        if (!"Donor_GT" %in% names(df) || anyNA(df$Donor_GT) || any(df$Donor_GT != "YES"))
+            stop("Expected Donor_GT = YES for all rows")
+    }
 
     missing_predictors <- setdiff(predictors, names(df))
     unexpected_missing <- setdiff(missing_predictors, allow_missing_predictors)
@@ -308,6 +323,7 @@ run_roc_analysis <- function(
         "Outcome: position-level observed donor splice-site usage (Splicing).",
         "Positive class: Splicing > threshold; thresholds 0.02, 0.05, 0.10, 0.50.",
         "ROC direction fixed to <; higher scores indicate positives; no automatic sign reversal.",
+        if (doe) "Dataset: GFP DoE (MOH194), GT candidates at positions 21..977, 50-read cutoff, GFP02.47 excluded.",
         "Original predictors, colours, ROC calculations and 2x2 layout retained.",
         "Added Pangolin Raw (near-black) and Usage (dark green).",
         "Pangolin roles were assigned upstream using GT/AG motifs and higher original mean PSSM at shared coordinates.",
@@ -361,12 +377,25 @@ pretty_names <- c(
     "Donor_Pangolin-USAGE" = "Pangolin (Usage)"
 )
 
+args <- if (interactive()) character() else commandArgs(trailingOnly = TRUE)
+doe <- identical(args, "--doe")
+if (length(args) && !doe)
+    stop("Usage: Rscript plot_donor_roc_auc.R [--doe]", call. = FALSE)
+
+input_file <- if (doe) {
+    "Donor_merged_splicing_with_donor_GT.ONLYGT_pos21-977_reads50_GTshift.no_GFP02.47.tsv"
+} else {
+    "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv"
+}
+output_site <- if (doe) "MOH194_DONOR" else "DONOR"
+
 run_roc_analysis(
-    infile = "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv",
+    infile = input_file,
     site = "Donor",
     predictors = predictors,
     fixed_colors = fixed_colors,
     pretty_names = pretty_names,
-    output_tsv = "ROC_AUC_values_DONOR_WITH_PANGOLIN.tsv",
-    output_tiff = "ROC_curves_2x2_fixed_colors_DONOR_WITH_PANGOLIN.tiff"
+    output_tsv = paste0("ROC_AUC_values_", output_site, "_WITH_PANGOLIN.tsv"),
+    output_tiff = paste0("ROC_curves_2x2_fixed_colors_", output_site, "_WITH_PANGOLIN.tiff"),
+    doe = doe
 )

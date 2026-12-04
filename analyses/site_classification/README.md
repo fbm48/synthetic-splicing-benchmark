@@ -1,4 +1,4 @@
-# Splice-site classification in GFP_optimized
+# Splice-site classification in GFP_optimized and GFP DoE
 
 ## Supplementary Figure 4A
 
@@ -87,3 +87,24 @@ The absolute PR-AUC tolerance is divided by prevalence for the
 PR-AUC-to-prevalence ratio and averaged across valid thresholds for the
 mean ratio. This accounts for the amplification of small PR-AUC differences
 when prevalence is low.
+
+## Supplementary Figure 7A — ROC curves in GFP DoE
+
+Both libraries use the same ROC scripts, predictor colours and four thresholds.
+The DoE launcher adds site-motif and coordinate checks and uses the archived
+[GFP DoE tables](../../data/GFP_DOE/gam_inputs/) with the 50-read cutoff and
+GFP02.47 excluded. The input has 189 constructs, with 8,413 donor positions
+and 12,671 acceptor positions.
+
+Use the same R packages as for Supplementary Figure 4A, plus Python 3:
+
+```bash
+run_dir=$(mktemp -d)
+bash analyses/site_classification/reproduce_suppl_figure7a.sh "$run_dir/doe"
+```
+
+The launcher compares 52 predictor–threshold combinations per site against
+the original DoE audits. Counts, predictor names, direction and status must
+match exactly. ROC-AUC values use an absolute tolerance of 1e-12. You can
+verify a GFP_optimized run generated with `reproduce_site_roc.sh` using
+`python3 analyses/site_classification/verify_site_roc_auc.py optimized /path/to/results`.

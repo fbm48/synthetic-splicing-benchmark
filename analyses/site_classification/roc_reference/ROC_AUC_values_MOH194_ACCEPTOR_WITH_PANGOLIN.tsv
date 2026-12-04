@@ -1,0 +1,53 @@
+Threshold	Predictor_raw	Predictor	N_total_rows	N_evaluated	N_positive	N_negative	N_splicing_excluded	N_score_excluded	N_distinct_scores	ROC_AUC	Direction	Status
+0.02	Acceptor_Pangolin-RAW	Pangolin (Raw)	12671	12671	73	12598	0	0	8039	0.9959963203552641	higher_score_is_positive	ok
+0.02	Acceptor_Pangolin-USAGE	Pangolin (Usage)	12671	12671	73	12598	0	0	3248	0.9949187411787477	higher_score_is_positive	ok
+0.02	Acceptor_OpenspliceAI	OpenspliceAI	12671	12671	73	12598	0	0	200	0.991591402853682	higher_score_is_positive	ok
+0.02	Acceptor_SpliceAI	SpliceAI	12671	12671	73	12598	0	0	12670	0.9912564942902439	higher_score_is_positive	ok
+0.02	Acceptor_Splicetransformer	Splicetransformer	12671	12671	73	12598	0	0	12669	0.9893525173597896	higher_score_is_positive	ok
+0.02	Acceptor_Alphagenome-RAW	Alphagenome (Raw)	12671	12671	73	12598	0	0	823	0.9843957618843608	higher_score_is_positive	ok
+0.02	Acceptor_Alphagenome-USAGE	Alphagenome (Usage)	12671	12671	73	12598	0	0	126	0.9741130903578955	higher_score_is_positive	ok
+0.02	Acceptor_MaxEntScan	MaxEntScan	12671	12671	73	12598	0	0	2638	0.9475346162796008	higher_score_is_positive	ok
+0.02	Acceptor_NNSplice	NNSplice	12671	12671	73	12598	0	0	2494	0.9267604990572541	higher_score_is_positive	ok
+0.02	Acceptor_Splicefinder	Splicefinder	12671	12671	73	12598	0	0	12520	0.9249739575970963	higher_score_is_positive	ok
+0.02	Acceptor_PSSM	PSSM	12671	12671	73	12598	0	0	3862	0.9139964595380436	higher_score_is_positive	ok
+0.02	Acceptor_Spliceator	Spliceator	12671	12671	73	12598	0	0	11044	0.9007713770613731	higher_score_is_positive	ok
+0.02	Acceptor_GeneSplicer	GeneSplicer	12671	11537	73	11464	0	1134	157	0.6499823150971713	higher_score_is_positive	ok
+0.05	Acceptor_Pangolin-RAW	Pangolin (Raw)	12671	12671	63	12608	0	0	8039	0.9979567017162195	higher_score_is_positive	ok
+0.05	Acceptor_Pangolin-USAGE	Pangolin (Usage)	12671	12671	63	12608	0	0	3248	0.9970578015470147	higher_score_is_positive	ok
+0.05	Acceptor_SpliceAI	SpliceAI	12671	12671	63	12608	0	0	12670	0.9950724155990653	higher_score_is_positive	ok
+0.05	Acceptor_OpenspliceAI	OpenspliceAI	12671	12671	63	12608	0	0	200	0.9933614837644026	higher_score_is_positive	ok
+0.05	Acceptor_Splicetransformer	Splicetransformer	12671	12671	63	12608	0	0	12669	0.9921629502054629	higher_score_is_positive	ok
+0.05	Acceptor_Alphagenome-RAW	Alphagenome (Raw)	12671	12671	63	12608	0	0	823	0.9913653966239626	higher_score_is_positive	ok
+0.05	Acceptor_Alphagenome-USAGE	Alphagenome (Usage)	12671	12671	63	12608	0	0	126	0.9812735426234791	higher_score_is_positive	ok
+0.05	Acceptor_MaxEntScan	MaxEntScan	12671	12671	63	12608	0	0	2638	0.9497730088228185	higher_score_is_positive	ok
+0.05	Acceptor_NNSplice	NNSplice	12671	12671	63	12608	0	0	2494	0.933404590685682	higher_score_is_positive	ok
+0.05	Acceptor_Splicefinder	Splicefinder	12671	12671	63	12608	0	0	12520	0.9300897389412618	higher_score_is_positive	ok
+0.05	Acceptor_PSSM	PSSM	12671	12671	63	12608	0	0	3862	0.9155745155507211	higher_score_is_positive	ok
+0.05	Acceptor_Spliceator	Spliceator	12671	12671	63	12608	0	0	11044	0.9059692510676013	higher_score_is_positive	ok
+0.05	Acceptor_GeneSplicer	GeneSplicer	12671	11537	63	11474	0	1134	157	0.6671709122903128	higher_score_is_positive	ok
+0.1	Acceptor_Pangolin-RAW	Pangolin (Raw)	12671	12671	42	12629	0	0	8039	0.9983692106979778	higher_score_is_positive	ok
+0.1	Acceptor_Pangolin-USAGE	Pangolin (Usage)	12671	12671	42	12629	0	0	3248	0.9972210596171321	higher_score_is_positive	ok
+0.1	Acceptor_SpliceAI	SpliceAI	12671	12671	42	12629	0	0	12670	0.9967384213959556	higher_score_is_positive	ok
+0.1	Acceptor_OpenspliceAI	OpenspliceAI	12671	12671	42	12629	0	0	200	0.9944223235259738	higher_score_is_positive	ok
+0.1	Acceptor_Splicetransformer	Splicetransformer	12671	12671	42	12629	0	0	12669	0.9936616027359554	higher_score_is_positive	ok
+0.1	Acceptor_Alphagenome-RAW	Alphagenome (Raw)	12671	12671	42	12629	0	0	823	0.9913323077271133	higher_score_is_positive	ok
+0.1	Acceptor_Alphagenome-USAGE	Alphagenome (Usage)	12671	12671	42	12629	0	0	126	0.978004140130991	higher_score_is_positive	ok
+0.1	Acceptor_Splicefinder	Splicefinder	12671	12671	42	12629	0	0	12520	0.9480277818626065	higher_score_is_positive	ok
+0.1	Acceptor_MaxEntScan	MaxEntScan	12671	12671	42	12629	0	0	2638	0.9466807310460806	higher_score_is_positive	ok
+0.1	Acceptor_NNSplice	NNSplice	12671	12671	42	12629	0	0	2494	0.9303822645536162	higher_score_is_positive	ok
+0.1	Acceptor_PSSM	PSSM	12671	12671	42	12629	0	0	3862	0.9080988955880079	higher_score_is_positive	ok
+0.1	Acceptor_Spliceator	Spliceator	12671	12671	42	12629	0	0	11044	0.901850992990434	higher_score_is_positive	ok
+0.1	Acceptor_GeneSplicer	GeneSplicer	12671	11537	42	11495	0	1134	157	0.6589800948652623	higher_score_is_positive	ok
+0.5	Acceptor_Pangolin-RAW	Pangolin (Raw)	12671	12671	20	12651	0	0	8039	0.999253023476405	higher_score_is_positive	ok
+0.5	Acceptor_Pangolin-USAGE	Pangolin (Usage)	12671	12671	20	12651	0	0	3248	0.9988617500592838	higher_score_is_positive	ok
+0.5	Acceptor_SpliceAI	SpliceAI	12671	12671	20	12651	0	0	12670	0.9977590704292151	higher_score_is_positive	ok
+0.5	Acceptor_Alphagenome-RAW	Alphagenome (Raw)	12671	12671	20	12651	0	0	823	0.9975950517745633	higher_score_is_positive	ok
+0.5	Acceptor_Splicetransformer	Splicetransformer	12671	12671	20	12651	0	0	12669	0.9975614575922852	higher_score_is_positive	ok
+0.5	Acceptor_OpenspliceAI	OpenspliceAI	12671	12671	20	12651	0	0	200	0.9972314441546123	higher_score_is_positive	ok
+0.5	Acceptor_Alphagenome-USAGE	Alphagenome (Usage)	12671	12671	20	12651	0	0	126	0.9940261639396095	higher_score_is_positive	ok
+0.5	Acceptor_Splicefinder	Splicefinder	12671	12671	20	12651	0	0	12520	0.969571575369536	higher_score_is_positive	ok
+0.5	Acceptor_Spliceator	Spliceator	12671	12671	20	12651	0	0	11044	0.9693660580191289	higher_score_is_positive	ok
+0.5	Acceptor_MaxEntScan	MaxEntScan	12671	12671	20	12651	0	0	2638	0.9613983084341159	higher_score_is_positive	ok
+0.5	Acceptor_NNSplice	NNSplice	12671	12671	20	12651	0	0	2494	0.9579242747608885	higher_score_is_positive	ok
+0.5	Acceptor_PSSM	PSSM	12671	12671	20	12651	0	0	3862	0.9021520037941665	higher_score_is_positive	ok
+0.5	Acceptor_GeneSplicer	GeneSplicer	12671	11537	20	11517	0	1134	157	0.6927628722757662	higher_score_is_positive	ok

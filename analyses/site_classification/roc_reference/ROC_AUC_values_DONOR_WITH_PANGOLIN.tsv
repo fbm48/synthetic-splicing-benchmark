@@ -1,0 +1,53 @@
+Threshold	Predictor_raw	Predictor	N_total_rows	N_evaluated	N_positive	N_negative	N_splicing_excluded	N_score_excluded	N_distinct_scores	ROC_AUC	Direction	Status
+0.02	Donor_Splicetransformer	Splicetransformer	147014	147014	1054	145960	0	0	146883	0.992311681919561	higher_score_is_positive	ok
+0.02	Donor_Alphagenome-RAW	Alphagenome (Raw)	147014	147014	1054	145960	0	0	1385	0.9869863263465908	higher_score_is_positive	ok
+0.02	Donor_MaxEntScan	MaxEntScan	147014	147014	1054	145960	0	0	810	0.9783539412945139	higher_score_is_positive	ok
+0.02	Donor_NNSplice	NNSplice	147014	147014	1054	145960	0	0	3293	0.9777275154795341	higher_score_is_positive	ok
+0.02	Donor_Pangolin-RAW	Pangolin (Raw)	147014	147014	1054	145960	0	0	48859	0.9750260462303364	higher_score_is_positive	ok
+0.02	Donor_Alphagenome-USAGE	Alphagenome (Usage)	147014	147014	1054	145960	0	0	149	0.9735607946446818	higher_score_is_positive	ok
+0.02	Donor_Pangolin-USAGE	Pangolin (Usage)	147014	147014	1054	145960	0	0	19904	0.9732719817963695	higher_score_is_positive	ok
+0.02	Donor_PSSM	PSSM	147014	147014	1054	145960	0	0	898	0.9730214257707787	higher_score_is_positive	ok
+0.02	Donor_Spliceator	Spliceator	147014	147014	1054	145960	0	0	120259	0.9714818933522897	higher_score_is_positive	ok
+0.02	Donor_SpliceAI	SpliceAI	147014	147014	1054	145960	0	0	146902	0.9703539004733689	higher_score_is_positive	ok
+0.02	Donor_OpenspliceAI	OpenspliceAI	147014	147014	1054	145960	0	0	2288	0.953798420507711	higher_score_is_positive	ok
+0.02	Donor_Splicefinder	Splicefinder	147014	147014	1054	145960	0	0	144206	0.9152035688080693	higher_score_is_positive	ok
+0.02	Donor_GeneSplicer	GeneSplicer	147014	143889	1054	142835	0	3125	7508	0.841652448064934	higher_score_is_positive	ok
+0.05	Donor_Splicetransformer	Splicetransformer	147014	147014	750	146264	0	0	146883	0.9965930828273991	higher_score_is_positive	ok
+0.05	Donor_Alphagenome-RAW	Alphagenome (Raw)	147014	147014	750	146264	0	0	1385	0.9927001449433901	higher_score_is_positive	ok
+0.05	Donor_MaxEntScan	MaxEntScan	147014	147014	750	146264	0	0	810	0.9834243650750242	higher_score_is_positive	ok
+0.05	Donor_Pangolin-RAW	Pangolin (Raw)	147014	147014	750	146264	0	0	48859	0.9825186101843243	higher_score_is_positive	ok
+0.05	Donor_NNSplice	NNSplice	147014	147014	750	146264	0	0	3293	0.9820328766249157	higher_score_is_positive	ok
+0.05	Donor_SpliceAI	SpliceAI	147014	147014	750	146264	0	0	146902	0.9815739165709494	higher_score_is_positive	ok
+0.05	Donor_Alphagenome-USAGE	Alphagenome (Usage)	147014	147014	750	146264	0	0	149	0.9809758518842641	higher_score_is_positive	ok
+0.05	Donor_Pangolin-USAGE	Pangolin (Usage)	147014	147014	750	146264	0	0	19904	0.9806470674032343	higher_score_is_positive	ok
+0.05	Donor_PSSM	PSSM	147014	147014	750	146264	0	0	898	0.9768457036591369	higher_score_is_positive	ok
+0.05	Donor_Spliceator	Spliceator	147014	147014	750	146264	0	0	120259	0.9754994986234937	higher_score_is_positive	ok
+0.05	Donor_OpenspliceAI	OpenspliceAI	147014	147014	750	146264	0	0	2288	0.9713707679264892	higher_score_is_positive	ok
+0.05	Donor_Splicefinder	Splicefinder	147014	147014	750	146264	0	0	144206	0.9270482050721067	higher_score_is_positive	ok
+0.05	Donor_GeneSplicer	GeneSplicer	147014	143889	750	143139	0	3125	7508	0.8676140627874537	higher_score_is_positive	ok
+0.1	Donor_Splicetransformer	Splicetransformer	147014	147014	572	146442	0	0	146883	0.9968318324169098	higher_score_is_positive	ok
+0.1	Donor_Alphagenome-RAW	Alphagenome (Raw)	147014	147014	572	146442	0	0	1385	0.9941408997647986	higher_score_is_positive	ok
+0.1	Donor_MaxEntScan	MaxEntScan	147014	147014	572	146442	0	0	810	0.98516992049073	higher_score_is_positive	ok
+0.1	Donor_Pangolin-RAW	Pangolin (Raw)	147014	147014	572	146442	0	0	48859	0.9841993042330035	higher_score_is_positive	ok
+0.1	Donor_SpliceAI	SpliceAI	147014	147014	572	146442	0	0	146902	0.984114184971008	higher_score_is_positive	ok
+0.1	Donor_NNSplice	NNSplice	147014	147014	572	146442	0	0	3293	0.9826206284394509	higher_score_is_positive	ok
+0.1	Donor_Alphagenome-USAGE	Alphagenome (Usage)	147014	147014	572	146442	0	0	149	0.9825458953987655	higher_score_is_positive	ok
+0.1	Donor_Pangolin-USAGE	Pangolin (Usage)	147014	147014	572	146442	0	0	19904	0.9824236185346727	higher_score_is_positive	ok
+0.1	Donor_OpenspliceAI	OpenspliceAI	147014	147014	572	146442	0	0	2288	0.9793853205015988	higher_score_is_positive	ok
+0.1	Donor_PSSM	PSSM	147014	147014	572	146442	0	0	898	0.9776105182289883	higher_score_is_positive	ok
+0.1	Donor_Spliceator	Spliceator	147014	147014	572	146442	0	0	120259	0.9763799360457075	higher_score_is_positive	ok
+0.1	Donor_Splicefinder	Splicefinder	147014	147014	572	146442	0	0	144206	0.9329519990395964	higher_score_is_positive	ok
+0.1	Donor_GeneSplicer	GeneSplicer	147014	143889	572	143317	0	3125	7508	0.8839639788681075	higher_score_is_positive	ok
+0.5	Donor_Splicetransformer	Splicetransformer	147014	147014	211	146803	0	0	146883	0.998703714650252	higher_score_is_positive	ok
+0.5	Donor_Alphagenome-RAW	Alphagenome (Raw)	147014	147014	211	146803	0	0	1385	0.9978146875299532	higher_score_is_positive	ok
+0.5	Donor_SpliceAI	SpliceAI	147014	147014	211	146803	0	0	146902	0.9929838268927508	higher_score_is_positive	ok
+0.5	Donor_Pangolin-RAW	Pangolin (Raw)	147014	147014	211	146803	0	0	48859	0.9915212161844517	higher_score_is_positive	ok
+0.5	Donor_MaxEntScan	MaxEntScan	147014	147014	211	146803	0	0	810	0.9894780324781901	higher_score_is_positive	ok
+0.5	Donor_Pangolin-USAGE	Pangolin (Usage)	147014	147014	211	146803	0	0	19904	0.9888388000903813	higher_score_is_positive	ok
+0.5	Donor_Alphagenome-USAGE	Alphagenome (Usage)	147014	147014	211	146803	0	0	149	0.988267056670362	higher_score_is_positive	ok
+0.5	Donor_OpenspliceAI	OpenspliceAI	147014	147014	211	146803	0	0	2288	0.9870447493018095	higher_score_is_positive	ok
+0.5	Donor_NNSplice	NNSplice	147014	147014	211	146803	0	0	3293	0.9846973729148516	higher_score_is_positive	ok
+0.5	Donor_PSSM	PSSM	147014	147014	211	146803	0	0	898	0.9820653515965377	higher_score_is_positive	ok
+0.5	Donor_Spliceator	Spliceator	147014	147014	211	146803	0	0	120259	0.9793580125256038	higher_score_is_positive	ok
+0.5	Donor_Splicefinder	Splicefinder	147014	147014	211	146803	0	0	144206	0.9417777307584368	higher_score_is_positive	ok
+0.5	Donor_GeneSplicer	GeneSplicer	147014	143889	211	143678	0	3125	7508	0.9226136194883912	higher_score_is_positive	ok
