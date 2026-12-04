@@ -1,0 +1,17 @@
+Predictor_group	Predictor_pretty	Method_pretty	Display_method	Pretty	N_selected	Expected_Mean_Splicing_Top25	Mean_Splicing_Top25	Median_Splicing_Top25	Max_Splicing_Top25	Score_cutoff_Top25	N_below_cutoff	N_at_cutoff	N_selected_at_cutoff	N_excluded_at_cutoff	N_randomized_at_cutoff
+Pangolin	Pangolin (Usage)	MaxDonor	Usage | MaxDonor	<b>Pangolin</b><br>Usage | MaxDonor	25	0.0030030379200000003	0.00300303792	0	0.015503876	0.00676975	24	1	1	0	0
+Pangolin	Pangolin (Usage)	MaxAcceptor	Usage | MaxAcceptor	<b>Pangolin</b><br>Usage | MaxAcceptor	25	0.0038833304	0.0038833304	0	0.027777778	9.5275e-4	24	1	1	0	0
+Pangolin	Pangolin (Raw)	MaxAcceptor	Raw | MaxAcceptor	<b>Pangolin</b><br>Raw | MaxAcceptor	25	0.004034380119999999	0.00403438012	0	0.017857143	0.009741	24	1	1	0	0
+Pangolin	Pangolin (Usage)	SumMaxD&A	Usage | SumMaxD&A	<b>Pangolin</b><br>Usage | SumMaxD&A	25	0.00409917752	0.00409917752	0	0.032786885	0.01091325	24	1	1	0	0
+Pangolin	Pangolin (Raw)	SumAllAcceptors	Raw | SumAllAcceptors	<b>Pangolin</b><br>Raw | SumAllAcceptors	25	0.00430987132	0.00430987132	0	0.016460905	0.0998225	24	1	1	0	0
+Pangolin	Pangolin (Usage)	ArithmPaired	Usage | ArithmPaired	<b>Pangolin</b><br>Usage | ArithmPaired	25	0.00453642604	0.00453642604	0	0.032786885	0.009383	24	1	1	0	0
+Pangolin	Pangolin (Usage)	GeomPaired	Usage | GeomPaired	<b>Pangolin</b><br>Usage | GeomPaired	25	0.00504229988	0.00504229988	0	0.027777778	0.00151092504777702	24	1	1	0	0
+Pangolin	Pangolin (Raw)	SumMaxD&A	Raw | SumMaxD&A	<b>Pangolin</b><br>Raw | SumMaxD&A	25	0.00518723048	0.00518723048	0	0.032786885	0.07769575	24	1	1	0	0
+Pangolin	Pangolin (Usage)	SumAllD&As	Usage | SumAllD&As	<b>Pangolin</b><br>Usage | SumAllD&As	25	0.00520893736	0.00520893736	0	0.026666667	0.0488045	24	1	1	0	0
+Pangolin	Pangolin (Raw)	ArithmPaired	Raw | ArithmPaired	<b>Pangolin</b><br>Raw | ArithmPaired	25	0.00577546576	0.00577546576	0	0.032786885	0.07539675	24	1	1	0	0
+Pangolin	Pangolin (Usage)	SumAllDonors	Usage | SumAllDonors	<b>Pangolin</b><br>Usage | SumAllDonors	25	0.005882588239999999	0.00588258824	0	0.026666667	0.02441375	24	1	1	0	0
+Pangolin	Pangolin (Raw)	MaxDonor	Raw | MaxDonor	<b>Pangolin</b><br>Raw | MaxDonor	25	0.00601048972	0.0060104897200000005	0	0.032786885	0.0518185	24	1	1	0	0
+Pangolin	Pangolin (Raw)	GeomPaired	Raw | GeomPaired	<b>Pangolin</b><br>Raw | GeomPaired	25	0.00626621876	0.00626621876	0	0.033333333	0.0152274150793889	24	1	1	0	0
+Pangolin	Pangolin (Raw)	SumAllDonors	Raw | SumAllDonors	<b>Pangolin</b><br>Raw | SumAllDonors	25	0.00907074272	0.00907074272	0	0.068965517	0.21418125	24	1	1	0	0
+Pangolin	Pangolin (Raw)	SumAllD&As	Raw | SumAllD&As	<b>Pangolin</b><br>Raw | SumAllD&As	25	0.009717700800000001	0.0097177008	0	0.068965517	0.396021	24	1	1	0	0
+Pangolin	Pangolin (Usage)	SumAllAcceptors	Usage | SumAllAcceptors	<b>Pangolin</b><br>Usage | SumAllAcceptors	25	0.01257843244	0.01257843244	0.009433962	0.086206897	0.0098995	24	1	1	0	0
