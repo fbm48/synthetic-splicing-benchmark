@@ -19,6 +19,7 @@ Each linked README describes the required inputs, commands and outputs.
 | 5C; Supplementary 22 | Top-three aggregation strategies by construct-level ROC-AUC. Figure 5C shows two of the four panels | [Top-three aggregation strategies](analyses/construct_aggregation/figure5c/README.md) |
 | 5D | Construct-level ROC-AUC over low splicing thresholds from 0.00 to 0.10 | [Low-splicing ROC-AUC](analyses/construct_aggregation/figure5d/README.md) |
 | 5E; Supplementary 24 | Cumulative prioritisation of GFP constructs by predicted splicing | [Cumulative prioritisation](analyses/construct_aggregation/cumulative_prioritisation/README.md) |
+| 6A–C | SpliceTransformer score plots for GFP413 | [Figure 6 score components](analyses/gfp413_mutagenesis/splicetransformer/README.md) |
 
 Figures 5B–D and Supplementary Figure 21 share the WIDE score matrix from the
 [construct aggregation workflow](analyses/construct_aggregation/README.md).
