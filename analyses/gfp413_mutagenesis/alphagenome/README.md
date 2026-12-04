@@ -31,3 +31,5 @@ a fixed seed along the mutation-position axis and keeps the score unchanged.
 For the panel A logos, use the [shared GFP413 logo script](../logos/README.md)
 with the same input directory. Isoform schematics and multipanel assembly
 were produced manually.
+
+See [score generation](score_generation.md) for the FASTA-to-CSV workflow and the verified conversion from the archived CSV to the five figure tables.
