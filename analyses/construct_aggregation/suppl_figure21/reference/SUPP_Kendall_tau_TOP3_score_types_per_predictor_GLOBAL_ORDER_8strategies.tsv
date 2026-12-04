@@ -1,0 +1,67 @@
+Predictor_group	Predictor_pretty	Method_pretty	Display_method	Kendall_tau	N	Kendall_tau_clean	Global_rank	Panel_label
+AlphaGenome	AlphaGenome (Raw)	GeomPaired	Raw | GeomPaired	0.49951559212529545	3125	0.49951559212529545	1	"AlphaGenome
+Raw | GeomPaired"
+SpliceTransformer	SpliceTransformer	SumMaxD&A	SumMaxD&A	0.48921440457538523	3125	0.48921440457538523	2	"SpliceTransformer
+SumMaxD&A"
+SpliceTransformer	SpliceTransformer	ArithmPaired	ArithmPaired	0.4884807590478262	3125	0.4884807590478262	3	"SpliceTransformer
+ArithmPaired"
+Pangolin	Pangolin (Raw)	GeomPaired	Raw | GeomPaired	0.4877186606805944	3125	0.4877186606805944	4	"Pangolin
+Raw | GeomPaired"
+AlphaGenome	AlphaGenome (Usage)	GeomPaired	Usage | GeomPaired	0.4801245762338466	3125	0.4801245762338466	5	"AlphaGenome
+Usage | GeomPaired"
+SpliceTransformer	SpliceTransformer	MaxDonor	MaxDonor	0.47965687686134856	3125	0.47965687686134856	6	"SpliceTransformer
+MaxDonor"
+Pangolin	Pangolin (Usage)	GeomPaired	Usage | GeomPaired	0.4726307764061868	3125	0.4726307764061868	7	"Pangolin
+Usage | GeomPaired"
+AlphaGenome	AlphaGenome (Raw)	SumMaxD&A	Raw | SumMaxD&A	0.4683104904344596	3125	0.4683104904344596	8	"AlphaGenome
+Raw | SumMaxD&A"
+OpenSpliceAI	OpenSpliceAI	GeomPaired	GeomPaired	0.4323553219645703	3125	0.4323553219645703	9	"OpenSpliceAI
+GeomPaired"
+Pangolin	Pangolin (Raw)	MaxAcceptor	Raw | MaxAcceptor	0.4308541339191515	3125	0.4308541339191515	10	"Pangolin
+Raw | MaxAcceptor"
+SpliceAI	SpliceAI	GeomPaired	GeomPaired	0.3598901199593148	3125	0.3598901199593148	11	"SpliceAI
+GeomPaired"
+OpenSpliceAI	OpenSpliceAI	SumAllAcceptors	SumAllAcceptors	0.34451156905076374	3125	0.34451156905076374	12	"OpenSpliceAI
+SumAllAcceptors"
+SpliceAI	SpliceAI	MaxAcceptor	MaxAcceptor	0.31809727584015884	3125	0.31809727584015884	13	"SpliceAI
+MaxAcceptor"
+OpenSpliceAI	OpenSpliceAI	MaxAcceptor	MaxAcceptor	0.30413236504175795	3125	0.30413236504175795	14	"OpenSpliceAI
+MaxAcceptor"
+SpliceAI	SpliceAI	SumAllAcceptors	SumAllAcceptors	0.28377133232309304	3125	0.28377133232309304	15	"SpliceAI
+SumAllAcceptors"
+MaxEntScan	MaxEntScan	MaxDonor	MaxDonor	0.2622349679001868	3125	0.2622349679001868	16	"MaxEntScan
+MaxDonor"
+NNSplice	NNSplice	ArithmPaired	ArithmPaired	0.22401887984513422	3125	0.22401887984513422	17	"NNSplice
+ArithmPaired"
+NNSplice	NNSplice	GeomPaired	GeomPaired	0.22123083683214662	3125	0.22123083683214662	18	"NNSplice
+GeomPaired"
+PSSM	PSSM	ArithmPaired	ArithmPaired	0.2166555785836919	3125	0.2166555785836919	19	"PSSM
+ArithmPaired"
+PSSM	PSSM	GeomPaired	GeomPaired	0.21327638329993306	3125	0.21327638329993306	20	"PSSM
+GeomPaired"
+MaxEntScan	MaxEntScan	ArithmPaired	ArithmPaired	0.2122915040118856	3125	0.2122915040118856	21	"MaxEntScan
+ArithmPaired"
+Spliceator	Spliceator	ArithmPaired	ArithmPaired	0.21004131304162302	3125	0.21004131304162302	22	"Spliceator
+ArithmPaired"
+MaxEntScan	MaxEntScan	GeomPaired	GeomPaired	0.20993397843093384	3125	0.20993397843093384	23	"MaxEntScan
+GeomPaired"
+Spliceator	Spliceator	GeomPaired	GeomPaired	0.20723450681168099	3125	0.20723450681168099	24	"Spliceator
+GeomPaired"
+PSSM	PSSM	MaxDonor	MaxDonor	0.20309641551124538	3125	0.20309641551124538	25	"PSSM
+MaxDonor"
+GeneSplicer	GeneSplicer	SumAllD&As	SumAllD&As	0.18065007620593437	3125	0.18065007620593437	26	"GeneSplicer
+SumAllD&As"
+GeneSplicer	GeneSplicer	SumAllDonors	SumAllDonors	0.17604820808085786	3125	0.17604820808085786	27	"GeneSplicer
+SumAllDonors"
+GeneSplicer	GeneSplicer	ArithmPaired	ArithmPaired	0.16438797565898008	3125	0.16438797565898008	28	"GeneSplicer
+ArithmPaired"
+SpliceFinder	SpliceFinder	ArithmPaired	ArithmPaired	0.155189447954481	3125	0.155189447954481	29	"SpliceFinder
+ArithmPaired"
+NNSplice	NNSplice	MaxDonor	MaxDonor	0.1537343527487368	3125	0.1537343527487368	30	"NNSplice
+MaxDonor"
+SpliceFinder	SpliceFinder	GeomPaired	GeomPaired	0.15207977144625912	3125	0.15207977144625912	31	"SpliceFinder
+GeomPaired"
+Spliceator	Spliceator	SumMaxD&A	SumMaxD&A	0.13734100976428035	3125	0.13734100976428035	32	"Spliceator
+SumMaxD&A"
+SpliceFinder	SpliceFinder	MaxAcceptor	MaxAcceptor	0.06578175992657823	3125	0.06578175992657823	33	"SpliceFinder
+MaxAcceptor"

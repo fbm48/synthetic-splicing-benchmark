@@ -1,0 +1,7 @@
+Predictor_group	Predictor_pretty	Method_pretty	Display_method	Kendall_tau	N	Kendall_tau_clean	Global_rank	Panel_label
+Pangolin	Pangolin (Raw)	GeomPaired	Raw | GeomPaired	0.4877186606805944	3125	0.4877186606805944	4	"Pangolin
+Raw | GeomPaired"
+Pangolin	Pangolin (Usage)	GeomPaired	Usage | GeomPaired	0.4726307764061868	3125	0.4726307764061868	7	"Pangolin
+Usage | GeomPaired"
+Pangolin	Pangolin (Raw)	MaxAcceptor	Raw | MaxAcceptor	0.4308541339191515	3125	0.4308541339191515	10	"Pangolin
+Raw | MaxAcceptor"

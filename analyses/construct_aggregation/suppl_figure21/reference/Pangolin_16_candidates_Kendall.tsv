@@ -1,0 +1,17 @@
+Predictor_group	Predictor_pretty	Method_pretty	Display_method	Kendall_tau	N	Kendall_tau_clean
+Pangolin	Pangolin (Raw)	ArithmPaired	Raw | ArithmPaired	0.17237050813998592	3125	0.17237050813998592
+Pangolin	Pangolin (Raw)	GeomPaired	Raw | GeomPaired	0.4877186606805944	3125	0.4877186606805944
+Pangolin	Pangolin (Raw)	MaxAcceptor	Raw | MaxAcceptor	0.4308541339191515	3125	0.4308541339191515
+Pangolin	Pangolin (Raw)	MaxDonor	Raw | MaxDonor	0.0013598285398478422	3125	0.0013598285398478422
+Pangolin	Pangolin (Raw)	SumAllAcceptors	Raw | SumAllAcceptors	0.40777715635091727	3125	0.40777715635091727
+Pangolin	Pangolin (Raw)	SumAllD&As	Raw | SumAllD&As	0.4139854425659841	3125	0.4139854425659841
+Pangolin	Pangolin (Raw)	SumAllDonors	Raw | SumAllDonors	0.3495692124535738	3125	0.3495692124535738
+Pangolin	Pangolin (Raw)	SumMaxD&A	Raw | SumMaxD&A	0.2858146114635474	3125	0.2858146114635474
+Pangolin	Pangolin (Usage)	ArithmPaired	Usage | ArithmPaired	0.1643225063580144	3125	0.1643225063580144
+Pangolin	Pangolin (Usage)	GeomPaired	Usage | GeomPaired	0.4726307764061868	3125	0.4726307764061868
+Pangolin	Pangolin (Usage)	MaxAcceptor	Usage | MaxAcceptor	0.41098572243533105	3125	0.41098572243533105
+Pangolin	Pangolin (Usage)	MaxDonor	Usage | MaxDonor	0.1104337838143721	3125	0.1104337838143721
+Pangolin	Pangolin (Usage)	SumAllAcceptors	Usage | SumAllAcceptors	0.34960103553380306	3125	0.34960103553380306
+Pangolin	Pangolin (Usage)	SumAllD&As	Usage | SumAllD&As	0.33654713289614063	3125	0.33654713289614063
+Pangolin	Pangolin (Usage)	SumAllDonors	Usage | SumAllDonors	0.28788060060604626	3125	0.28788060060604626
+Pangolin	Pangolin (Usage)	SumMaxD&A	Usage | SumMaxD&A	0.23553831977860556	3125	0.23553831977860556
