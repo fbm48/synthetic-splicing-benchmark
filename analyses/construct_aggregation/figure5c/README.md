@@ -1,4 +1,4 @@
-# Figure 5C — Construct-level ROC-AUC in GFP_optimized
+# Figure 5C and Supplementary Figure 22 — Construct-level ROC-AUC in GFP_optimized
 
 Figure 5C compares the three highest-ranked aggregation strategies for each
 of the 13 predictor outputs. The left panel uses mean ROC-AUC over the valid
@@ -27,8 +27,13 @@ bash analyses/construct_aggregation/figure5c/reproduce_figure5c.sh \
   "$run_dir/run"
 ```
 
-The output directory contains Figure 5C as PDF, PNG and TIFF, the original
-four-panel export (mean and cutoffs >0, >0.10 and >0.30), and the numerical
-audits. The launcher checks the four archived TSVs. Selection ranks and
+The same run generates both figures in PDF, PNG and TIFF.
+
+| Manuscript figure | Output filename stem | Panels |
+| --- | --- | --- |
+| Figure 5C | `Figure5C_construct_ROC_AUC` | Mean ROC-AUC and splicing >0.30 |
+| Supplementary Figure 22 | `Splicing_predictor_TOP3_scoretypes_Pangolin_same_as_rest` | Mean ROC-AUC and splicing >0.30, >0.10 and >0 |
+
+The launcher checks the four archived numerical TSVs. Selection ranks and
 counts must agree exactly, and AUCs must match within an absolute tolerance of
 `1e-12`.
