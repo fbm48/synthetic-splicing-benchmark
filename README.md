@@ -33,3 +33,4 @@ Figures 5B–D and Supplementary Figure 21 share the WIDE score matrix from the
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
+| 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
