@@ -5,11 +5,15 @@ Comprehensive benchmarking of splice-site prediction methods and sequence determ
 
 This index lists the reproduction workflows currently available in this repository.
 Each linked README describes the required inputs, commands and outputs.
+Some workflows start from archived scores or fitted outputs. The figure
+workflows reproduce computational panels or components. Manual schematics
+and panel assembly are part of the manuscript figures.
 
 ### Main figures
 
 | Figure | Analysis | Reproduction instructions |
 | --- | --- | --- |
+| 1B | GFP023 donor and acceptor score tracks and their Pearson ranking in the GFP DoE library. Region shading was added during manual assembly. | [GFP023 score tracks](analyses/gfp023_score_tracks/README.md) |
 | 2A | Distribution of predictor scores across observed splice-site usage bins | [Score distributions](analyses/site_score_distributions/README.md) |
 | 2B | Pearson correlations with measured usage and between predictors | [Score correlations](analyses/site_score_correlations/README.md) |
 | 3A; Supplementary 4B | Precision–recall curves at four usage cutoffs. Figure 3A uses the curves at 0.05 and 0.50 | [Splice-site classification](analyses/site_classification/README.md) |
@@ -19,10 +23,12 @@ Each linked README describes the required inputs, commands and outputs.
 | 5C; Supplementary 22 | Top-three aggregation strategies by construct-level ROC-AUC. Figure 5C shows two of the four panels | [Top-three aggregation strategies](analyses/construct_aggregation/figure5c/README.md) |
 | 5D | Construct-level ROC-AUC over low splicing thresholds from 0.00 to 0.10 | [Low-splicing ROC-AUC](analyses/construct_aggregation/figure5d/README.md) |
 | 5E; Supplementary 24 | Cumulative prioritisation of GFP constructs by predicted splicing | [Cumulative prioritisation](analyses/construct_aggregation/cumulative_prioritisation/README.md) |
-| 6A–C | SpliceTransformer score plots for GFP413 | [Figure 6 score components](analyses/gfp413_mutagenesis/splicetransformer/README.md) |
+| 6A–C | SpliceTransformer saturation mutagenesis score plots for GFP413, with sequence logos in panel A | [Figure 6 score components](analyses/gfp413_mutagenesis/splicetransformer/README.md) and [shared logos](analyses/gfp413_mutagenesis/logos/README.md) |
 
-Figures 5B–D and Supplementary Figure 21 share the WIDE score matrix from the
-[construct aggregation workflow](analyses/construct_aggregation/README.md).
+The [construct aggregation workflow](analyses/construct_aggregation/README.md)
+describes the eight strategies illustrated in Figure 5A and supplies the
+construct-level score matrix used by the ranking, classification and
+prioritisation analyses.
 
 ### Other supplementary figures
 
@@ -34,7 +40,19 @@ Figures 5B–D and Supplementary Figure 21 share the WIDE score matrix from the
 | 6 | Real flanking sequence versus N padding for AlphaGenome and SpliceTransformer | [Flank sensitivity](analyses/flank_sensitivity/README.md) |
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
+| 18 and Additional file 2 | Construct-grouped cross-validation of reference score cutoffs and the source workbook export | [Reference score cutoffs](analyses/reference_cutoffs/README.md) |
 | 20 | Construct-level Pearson correlations across eight aggregation strategies | [Pearson correlation heatmap](analyses/construct_aggregation/suppl_figure20/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
 | 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
 | 25 | Observed splicing among the 25 lowest-scoring GFP constructs | [Top-25 construct prioritisation](analyses/construct_aggregation/suppl_figure25/README.md) |
+| 26A–C | AlphaGenome (Raw) saturation mutagenesis score plots for GFP413, with sequence logos in panel A | [Supplementary Figure 26 score components](analyses/gfp413_mutagenesis/alphagenome/README.md) and [shared logos](analyses/gfp413_mutagenesis/logos/README.md) |
+
+### Predictor scoring and library inputs
+
+- [Predictor scoring and harmonisation resources](resources/) describe the individual tools.
+- [GFP DoE position tables](analyses/doe_position_tables/README.md) and
+  [ORFeome position tables](analyses/orfeome_position_tables/README.md) document the
+  library-specific preparation of harmonised evaluation inputs.
+- For GFP413, see the score-generation records for
+  [SpliceTransformer](analyses/gfp413_mutagenesis/splicetransformer/score_generation/README.md)
+  and [AlphaGenome (Raw)](analyses/gfp413_mutagenesis/alphagenome/score_generation.md).
