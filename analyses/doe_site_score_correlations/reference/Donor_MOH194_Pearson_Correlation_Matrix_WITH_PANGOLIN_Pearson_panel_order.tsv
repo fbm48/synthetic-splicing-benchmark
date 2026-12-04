@@ -1,0 +1,14 @@
+Predictor	Display_name	Pearson_r	Pairwise_n
+Donor_Pangolin-USAGE	Pangolin (Usage)	0.7554711193751831	8413
+Donor_Splicetransformer	SpliceTransformer	0.6909748100809059	8413
+Donor_OpenspliceAI	OpenSpliceAI	0.6871383049485319	8413
+Donor_Alphagenome-RAW	AlphaGenome (Raw)	0.6047644476085998	8413
+Donor_Pangolin-RAW	Pangolin (Raw)	0.5831022327731262	8413
+Donor_SpliceAI	SpliceAI	0.5159688989784738	8413
+Donor_Alphagenome-USAGE	AlphaGenome (Usage)	0.5006783510782946	8413
+Donor_GeneSplicer	GeneSplicer	0.2657352473050231	8224
+Donor_NNSplice	NNSplice	0.2268718563517707	8413
+Donor_Splicefinder	SpliceFinder	0.196110232129669	8413
+Donor_PSSM	PSSM	0.1552945444147963	8413
+Donor_Spliceator	Spliceator	0.13458703166597055	8413
+Donor_MaxEntScan	MaxEntScan	0.11101650022900393	8413

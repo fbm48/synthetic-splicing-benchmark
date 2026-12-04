@@ -1,0 +1,14 @@
+Predictor	Display_name	Pearson_r	Pairwise_n
+Acceptor_Pangolin-USAGE	Pangolin (Usage)	0.8197968119022451	12671
+Acceptor_Pangolin-RAW	Pangolin (Raw)	0.815280916299396	12671
+Acceptor_OpenspliceAI	OpenSpliceAI	0.72479854981044	12671
+Acceptor_Splicetransformer	SpliceTransformer	0.7088559046113905	12671
+Acceptor_SpliceAI	SpliceAI	0.6563720608259958	12671
+Acceptor_Alphagenome-RAW	AlphaGenome (Raw)	0.6392296169353933	12671
+Acceptor_Alphagenome-USAGE	AlphaGenome (Usage)	0.5333932710937268	12671
+Acceptor_NNSplice	NNSplice	0.2720274871890454	12671
+Acceptor_GeneSplicer	GeneSplicer	0.1979777273618629	11537
+Acceptor_Splicefinder	SpliceFinder	0.18846131178057104	12671
+Acceptor_Spliceator	Spliceator	0.13968317485132223	12671
+Acceptor_PSSM	PSSM	0.08460852552375851	12671
+Acceptor_MaxEntScan	MaxEntScan	0.08128797070255167	12671
