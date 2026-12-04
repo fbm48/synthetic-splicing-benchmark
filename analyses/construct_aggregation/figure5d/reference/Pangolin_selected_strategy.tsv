@@ -1,0 +1,2 @@
+Predictor_group	Model	Display_method	Mean_AUC_0_0.1	N_valid_thresholds
+Pangolin	Pangolin | Raw | GeomPaired	Raw | GeomPaired	0.9080662034742881	11

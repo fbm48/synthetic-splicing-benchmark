@@ -1,0 +1,12 @@
+Predictor_group	Predictor_pretty	Colour
+NNSplice	NNSplice	#F0E442
+AlphaGenome	AlphaGenome (Raw)	#0072B2
+GeneSplicer	GeneSplicer	#AA4499
+MaxEntScan	MaxEntScan	#bc8a5f
+OpenSpliceAI	OpenSpliceAI	purple2
+PSSM	PSSM	#CC79A7
+SpliceAI	SpliceAI	#56B4E9
+Spliceator	Spliceator	#999999
+SpliceFinder	SpliceFinder	#D55E00
+SpliceTransformer	SpliceTransformer	red
+Pangolin	Pangolin (Raw)	#222222

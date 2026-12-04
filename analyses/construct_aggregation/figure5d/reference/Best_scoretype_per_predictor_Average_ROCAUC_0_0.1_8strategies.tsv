@@ -1,0 +1,12 @@
+Predictor_group	Model	Display_method	Mean_AUC_0_0.1	N_valid_thresholds
+AlphaGenome	AlphaGenome | Raw | GeomPaired	Raw | GeomPaired	0.9116863085744423	11
+Pangolin	Pangolin | Raw | GeomPaired	Raw | GeomPaired	0.9080662034742881	11
+SpliceTransformer	SpliceTransformer | SumMaxD&A	SumMaxD&A	0.9040979156439248	11
+OpenSpliceAI	OpenSpliceAI | GeomPaired	GeomPaired	0.8546833406842888	11
+SpliceAI	SpliceAI | GeomPaired	GeomPaired	0.824958277271162	11
+MaxEntScan	MaxEntScan | MaxDonor	MaxDonor	0.7042257541906095	11
+NNSplice	NNSplice | ArithmPaired	ArithmPaired	0.6914729717044298	11
+PSSM	PSSM | ArithmPaired	ArithmPaired	0.6844637596513583	11
+Spliceator	Spliceator | ArithmPaired	ArithmPaired	0.6827282778191182	11
+GeneSplicer	GeneSplicer | SumAllD&As	SumAllD&As	0.6548786392551461	11
+SpliceFinder	SpliceFinder | ArithmPaired	ArithmPaired	0.6478802550080557	11
