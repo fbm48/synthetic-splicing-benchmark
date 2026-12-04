@@ -1,0 +1,2 @@
+Predictor_group	Predictor_pretty	Method_pretty	Kendall_tau	N	Kendall_tau_clean	Display_method
+Pangolin	Pangolin (Raw)	GeomPaired	0.4877186606805944	3125	0.4877186606805944	Raw | GeomPaired

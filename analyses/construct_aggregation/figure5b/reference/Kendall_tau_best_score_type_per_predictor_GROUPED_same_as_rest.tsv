@@ -1,0 +1,12 @@
+Predictor_group	Predictor_pretty	Method_pretty	Kendall_tau	N	Kendall_tau_clean	Display_method
+AlphaGenome	AlphaGenome (Raw)	GeomPaired	0.49951559212529545	3125	0.49951559212529545	Raw | GeomPaired
+SpliceTransformer	SpliceTransformer	SumMaxD&A	0.48921440457538523	3125	0.48921440457538523	SumMaxD&A
+Pangolin	Pangolin (Raw)	GeomPaired	0.4877186606805944	3125	0.4877186606805944	Raw | GeomPaired
+OpenSpliceAI	OpenSpliceAI	GeomPaired	0.4323553219645703	3125	0.4323553219645703	GeomPaired
+SpliceAI	SpliceAI	GeomPaired	0.3598901199593148	3125	0.3598901199593148	GeomPaired
+MaxEntScan	MaxEntScan	MaxDonor	0.2622349679001868	3125	0.2622349679001868	MaxDonor
+NNSplice	NNSplice	ArithmPaired	0.22401887984513422	3125	0.22401887984513422	ArithmPaired
+PSSM	PSSM	ArithmPaired	0.2166555785836919	3125	0.2166555785836919	ArithmPaired
+Spliceator	Spliceator	ArithmPaired	0.21004131304162302	3125	0.21004131304162302	ArithmPaired
+GeneSplicer	GeneSplicer	SumAllD&As	0.18065007620593437	3125	0.18065007620593437	SumAllD&As
+SpliceFinder	SpliceFinder	ArithmPaired	0.155189447954481	3125	0.155189447954481	ArithmPaired
