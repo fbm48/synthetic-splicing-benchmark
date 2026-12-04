@@ -35,6 +35,7 @@ prioritisation analyses.
 | Supplementary figure | Analysis | Reproduction instructions |
 | --- | --- | --- |
 | 2 | Input context sensitivity for OpenSpliceAI and AlphaGenome | [Context sensitivity](analyses/context_sensitivity/README.md) |
+| 3C | Donor and acceptor predictor score distributions across four observed usage categories in GFP DoE | [GFP DoE score distributions](analyses/doe_site_score_distributions/README.md) |
 | 4A | Splice-site ROC curves at four observed usage cutoffs | [Splice-site classification](analyses/site_classification/README.md) |
 | 5 | Sensitivity to minimum read coverage (20, 50 and 100 reads) | [Read-depth sensitivity](analyses/read_depth_sensitivity/README.md) |
 | 6 | Real flanking sequence versus N padding for AlphaGenome and SpliceTransformer | [Flank sensitivity](analyses/flank_sensitivity/README.md) |
