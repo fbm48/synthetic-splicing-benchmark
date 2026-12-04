@@ -45,3 +45,12 @@ placement.
 
 This workflow regenerates the six score plots. The sequence logos,
 experimental isoform schematic and final multipanel assembly are separate.
+
+## Score generation and Figure 6A logos
+
+See [score generation](score_generation/README.md) for the historical
+inference settings and the verified conversion from archived NPZ files
+to the figure tables.
+
+Use the [shared logo script](../logos/README.md) with the
+[verified SpliceTransformer matrices](../../../data/GFP_optimized/gfp413_mutagenesis/splicetransformer_logos).
