@@ -1,0 +1,2 @@
+Dataset	Input_file	Rows	Constructs	Position_min	Position_max	Duplicate_keys	Usage_min	Usage_max	Predictors_requested	Thresholds	Evaluation	Score_orientation	Shared_legend
+MOH194	Acceptor_merged_splicing_with_acceptor_AG.ONLYAG_pos71-1027_reads50_AGshift.no_GFP02.47.tsv	12671	189	77	1011	0	0	0.990418	13	0.02;0.05;0.10;0.50	pairwise complete observations per predictor	fixed a priori; higher score means stronger evidence	TRUE

@@ -41,6 +41,7 @@ prioritisation analyses.
 | 5 | Sensitivity to minimum read coverage (20, 50 and 100 reads) | [Read-depth sensitivity](analyses/read_depth_sensitivity/README.md) |
 | 6 | Real flanking sequence versus N padding for AlphaGenome and SpliceTransformer | [Flank sensitivity](analyses/flank_sensitivity/README.md) |
 | 7A | Donor and acceptor ROC curves at four observed usage thresholds in GFP DoE | [Splice-site classification](analyses/site_classification/README.md#supplementary-figure-7a--roc-curves-in-gfp-doe) |
+| 7B | Donor and acceptor precision–recall curves at four observed usage thresholds in GFP DoE | [Splice-site classification](analyses/site_classification/README.md#supplementary-figure-7b--precisionrecall-curves-in-gfp-doe) |
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
 | 18 and Additional file 2 | Construct-grouped cross-validation of reference score cutoffs and the source workbook export | [Reference score cutoffs](analyses/reference_cutoffs/README.md) |

@@ -108,3 +108,24 @@ the original DoE audits. Counts, predictor names, direction and status must
 match exactly. ROC-AUC values use an absolute tolerance of 1e-12. You can
 verify a GFP_optimized run generated with `reproduce_site_roc.sh` using
 `python3 analyses/site_classification/verify_site_roc_auc.py optimized /path/to/results`.
+
+## Supplementary Figure 7B — precision–recall curves in GFP DoE
+
+The donor and acceptor scripts used for Figure 3A and Supplementary
+Figure 4B also generate the DoE panels. The DoE launcher selects the same
+189-construct input tables as Supplementary Figure 7A and validates their
+motif and coordinate fields. The four thresholds, fixed score directions,
+pairwise handling of missing values, PRROC integral and figure layout are
+shared across libraries.
+
+Use the same R packages as for Supplementary Figure 4B:
+
+```bash
+run_dir=$(mktemp -d)
+bash analyses/site_classification/reproduce_suppl_figure7b.sh "$run_dir/doe"
+```
+
+The launcher verifies the archived input audits and the 52 predictor–threshold
+combinations per site. Counts, predictor names, status and score direction
+must match exactly. PR-AUC and prevalence use absolute tolerance of 1e-12.
+For the PR-AUC-to-prevalence ratio the tolerance is scaled by prevalence.

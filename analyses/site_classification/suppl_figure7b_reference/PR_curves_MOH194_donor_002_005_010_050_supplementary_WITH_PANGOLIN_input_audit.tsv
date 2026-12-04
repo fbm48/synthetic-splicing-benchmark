@@ -1,0 +1,2 @@
+Dataset	Input_file	Rows	Constructs	Position_min	Position_max	Duplicate_keys	Usage_min	Usage_max	Predictors_requested	Thresholds	Evaluation	Score_orientation	Shared_legend
+MOH194	Donor_merged_splicing_with_donor_GT.ONLYGT_pos21-977_reads50_GTshift.no_GFP02.47.tsv	8413	189	63	949	0	0	0.986934	13	0.02;0.05;0.10;0.50	pairwise complete observations per predictor	fixed a priori; higher score means stronger evidence	TRUE

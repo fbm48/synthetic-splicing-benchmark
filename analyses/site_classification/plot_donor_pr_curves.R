@@ -16,9 +16,21 @@ suppressPackageStartupMessages({
 # 1) CONFIGURATION
 # ==============================================================================
 
-infile <- "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv"
+args <- if (interactive()) character() else commandArgs(trailingOnly = TRUE)
+doe <- identical(args, "--doe")
+if (length(args) && !doe)
+    stop("Usage: Rscript plot_donor_pr_curves.R [--doe]", call. = FALSE)
 
-output_prefix <- "PR_curves_donor_002_005_010_050_supplementary_WITH_PANGOLIN"
+infile <- if (doe) {
+    "Donor_merged_splicing_with_donor_GT.ONLYGT_pos21-977_reads50_GTshift.no_GFP02.47.tsv"
+} else {
+    "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv"
+}
+output_prefix <- if (doe) {
+    "PR_curves_MOH194_donor_002_005_010_050_supplementary_WITH_PANGOLIN"
+} else {
+    "PR_curves_donor_002_005_010_050_supplementary_WITH_PANGOLIN"
+}
 
 thresholds <- c(0.02, 0.05, 0.10, 0.50)
 
@@ -127,7 +139,8 @@ df_raw <- readr::read_tsv(
     name_repair = "check_unique"
 )
 
-required_columns <- c("Sample", "Position", "Splicing", predictors)
+required_columns <- c("Sample", "Position", "Splicing",
+                      if (doe) "Donor_GT", predictors)
 missing_columns <- setdiff(required_columns, names(df_raw))
 
 if (length(missing_columns) > 0L) {
@@ -136,6 +149,13 @@ if (length(missing_columns) > 0L) {
         paste(missing_columns, collapse = ", "),
         call. = FALSE
     )
+}
+
+if (doe) {
+    if (nrow(readr::problems(df_raw)) || !nrow(df_raw))
+        stop("Expected a nonempty, well-formed GFP DoE input", call. = FALSE)
+    if (anyNA(df_raw$Donor_GT) || any(df_raw$Donor_GT != "YES"))
+        stop("Expected Donor_GT = YES for all rows", call. = FALSE)
 }
 
 to_numeric_checked <- function(x, column_name) {
@@ -177,6 +197,8 @@ if (any(is.na(df$Sample)) || any(df$Sample == "")) {
 if (any(is.na(df$Position)) || any(df$Position %% 1 != 0)) {
     stop("Position must contain non-missing integers", call. = FALSE)
 }
+if (doe && any(df$Position < 21 | df$Position > 977))
+    stop("Expected integer positions in 21..977", call. = FALSE)
 
 if (any(is.na(df$Splicing))) {
     stop("Missing observed donor-site usage values detected", call. = FALSE)
@@ -345,6 +367,7 @@ input_audit <- tibble(
     Shared_legend = include_legend
 )
 
+if (doe) input_audit <- add_column(input_audit, Dataset = "MOH194", .before = 1L)
 readr::write_tsv(
     input_audit,
     paste0(output_prefix, "_input_audit.tsv")
@@ -496,6 +519,7 @@ cat("\nWrote prefix:", output_prefix, "\n")
 
 writeLines(c(
     paste0("Input: ", normalizePath(infile)),
+    if (doe) "Dataset: GFP DoE (MOH194), GT candidates at positions 21..977, 50-read cutoff, GFP02.47 excluded.",
     "Outcome: position-level observed donor splice-site usage (Splicing).",
     "Positive class: Splicing > threshold; thresholds 0.02, 0.05, 0.10 and 0.50.",
     "PR-AUC: PRROC::pr.curve auc.integral, exactly as in the original script (not average precision).",
