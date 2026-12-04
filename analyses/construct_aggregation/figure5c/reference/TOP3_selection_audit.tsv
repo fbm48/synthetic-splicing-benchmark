@@ -1,0 +1,53 @@
+Panel	Predictor_pretty	Selected_strategies
+Mean ROC-AUC	AlphaGenome (Raw)	3
+Mean ROC-AUC	AlphaGenome (Usage)	3
+Mean ROC-AUC	GeneSplicer	3
+Mean ROC-AUC	MaxEntScan	3
+Mean ROC-AUC	NNSplice	3
+Mean ROC-AUC	OpenSpliceAI	3
+Mean ROC-AUC	PSSM	3
+Mean ROC-AUC	Pangolin (Raw)	3
+Mean ROC-AUC	Pangolin (Usage)	3
+Mean ROC-AUC	SpliceAI	3
+Mean ROC-AUC	SpliceFinder	3
+Mean ROC-AUC	SpliceTransformer	3
+Mean ROC-AUC	Spliceator	3
+Splicing > 0.3	AlphaGenome (Raw)	3
+Splicing > 0.3	AlphaGenome (Usage)	3
+Splicing > 0.3	GeneSplicer	3
+Splicing > 0.3	MaxEntScan	3
+Splicing > 0.3	NNSplice	3
+Splicing > 0.3	OpenSpliceAI	3
+Splicing > 0.3	PSSM	3
+Splicing > 0.3	Pangolin (Raw)	3
+Splicing > 0.3	Pangolin (Usage)	3
+Splicing > 0.3	SpliceAI	3
+Splicing > 0.3	SpliceFinder	3
+Splicing > 0.3	SpliceTransformer	3
+Splicing > 0.3	Spliceator	3
+Splicing > 0.1	AlphaGenome (Raw)	3
+Splicing > 0.1	AlphaGenome (Usage)	3
+Splicing > 0.1	GeneSplicer	3
+Splicing > 0.1	MaxEntScan	3
+Splicing > 0.1	NNSplice	3
+Splicing > 0.1	OpenSpliceAI	3
+Splicing > 0.1	PSSM	3
+Splicing > 0.1	Pangolin (Raw)	3
+Splicing > 0.1	Pangolin (Usage)	3
+Splicing > 0.1	SpliceAI	3
+Splicing > 0.1	SpliceFinder	3
+Splicing > 0.1	SpliceTransformer	3
+Splicing > 0.1	Spliceator	3
+Splicing > 0	AlphaGenome (Raw)	3
+Splicing > 0	AlphaGenome (Usage)	3
+Splicing > 0	GeneSplicer	3
+Splicing > 0	MaxEntScan	3
+Splicing > 0	NNSplice	3
+Splicing > 0	OpenSpliceAI	3
+Splicing > 0	PSSM	3
+Splicing > 0	Pangolin (Raw)	3
+Splicing > 0	Pangolin (Usage)	3
+Splicing > 0	SpliceAI	3
+Splicing > 0	SpliceFinder	3
+Splicing > 0	SpliceTransformer	3
+Splicing > 0	Spliceator	3

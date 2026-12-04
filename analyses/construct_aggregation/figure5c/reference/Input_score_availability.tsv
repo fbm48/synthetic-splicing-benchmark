@@ -1,0 +1,105 @@
+Predictor	Method	N_complete_constructs	Unique_scores
+AlphaGenome (Raw)	ArithmPaired	3125	2263
+AlphaGenome (Raw)	GeomPaired	3125	3008
+AlphaGenome (Raw)	MaxAcceptor	3125	611
+AlphaGenome (Raw)	MaxDonor	3125	459
+AlphaGenome (Raw)	SumAllAcceptors	3125	3104
+AlphaGenome (Raw)	SumAllD&As	3125	3120
+AlphaGenome (Raw)	SumAllDonors	3125	3115
+AlphaGenome (Raw)	SumBestD&A	3125	1694
+AlphaGenome (Usage)	ArithmPaired	3125	995
+AlphaGenome (Usage)	GeomPaired	3125	1461
+AlphaGenome (Usage)	MaxAcceptor	3125	139
+AlphaGenome (Usage)	MaxDonor	3125	117
+AlphaGenome (Usage)	SumAllAcceptors	3125	2869
+AlphaGenome (Usage)	SumAllD&As	3125	3047
+AlphaGenome (Usage)	SumAllDonors	3125	2927
+AlphaGenome (Usage)	SumBestD&A	3125	1304
+GeneSplicer	ArithmPaired	3125	3017
+GeneSplicer	GeomPaired	3125	1559
+GeneSplicer	MaxAcceptor	3125	1783
+GeneSplicer	MaxDonor	3125	3075
+GeneSplicer	SumAllAcceptors	3125	1789
+GeneSplicer	SumAllD&As	3125	3112
+GeneSplicer	SumAllDonors	3125	3095
+GeneSplicer	SumBestD&A	3125	3110
+MaxEntScan	ArithmPaired	3125	682
+MaxEntScan	GeomPaired	3125	1470
+MaxEntScan	MaxAcceptor	3125	308
+MaxEntScan	MaxDonor	3125	40
+MaxEntScan	SumAllAcceptors	3125	2824
+MaxEntScan	SumAllD&As	3125	2885
+MaxEntScan	SumAllDonors	3125	2798
+MaxEntScan	SumBestD&A	3125	576
+NNSplice	ArithmPaired	3125	2320
+NNSplice	GeomPaired	3125	2306
+NNSplice	MaxAcceptor	3125	1330
+NNSplice	MaxDonor	3125	152
+NNSplice	SumAllAcceptors	3125	3122
+NNSplice	SumAllD&As	3125	3124
+NNSplice	SumAllDonors	3125	3124
+NNSplice	SumBestD&A	3125	2514
+OpenspliceAI	ArithmPaired	3125	2073
+OpenspliceAI	GeomPaired	3125	1430
+OpenspliceAI	MaxAcceptor	3125	808
+OpenspliceAI	MaxDonor	3125	1989
+OpenspliceAI	SumAllAcceptors	3125	845
+OpenspliceAI	SumAllD&As	3125	2162
+OpenspliceAI	SumAllDonors	3125	2074
+OpenspliceAI	SumBestD&A	3125	2116
+PSSM	ArithmPaired	3125	474
+PSSM	GeomPaired	3125	483
+PSSM	MaxAcceptor	3125	115
+PSSM	MaxDonor	3125	34
+PSSM	SumAllAcceptors	3125	3125
+PSSM	SumAllD&As	3125	3124
+PSSM	SumAllDonors	3125	3122
+PSSM	SumBestD&A	3125	443
+Pangolin (Raw)	ArithmPaired	3125	3117
+Pangolin (Raw)	GeomPaired	3125	3125
+Pangolin (Raw)	MaxAcceptor	3125	3110
+Pangolin (Raw)	MaxDonor	3125	3113
+Pangolin (Raw)	SumAllAcceptors	3125	3119
+Pangolin (Raw)	SumAllD&As	3125	3122
+Pangolin (Raw)	SumAllDonors	3125	3118
+Pangolin (Raw)	SumBestD&A	3125	3120
+Pangolin (Usage)	ArithmPaired	3125	3104
+Pangolin (Usage)	GeomPaired	3125	3125
+Pangolin (Usage)	MaxAcceptor	3125	2969
+Pangolin (Usage)	MaxDonor	3125	3106
+Pangolin (Usage)	SumAllAcceptors	3125	3034
+Pangolin (Usage)	SumAllD&As	3125	3114
+Pangolin (Usage)	SumAllDonors	3125	3102
+Pangolin (Usage)	SumBestD&A	3125	3115
+SpliceAI	ArithmPaired	3125	3125
+SpliceAI	GeomPaired	3125	3125
+SpliceAI	MaxAcceptor	3125	3125
+SpliceAI	MaxDonor	3125	3122
+SpliceAI	SumAllAcceptors	3125	3125
+SpliceAI	SumAllD&As	3125	3125
+SpliceAI	SumAllDonors	3125	3125
+SpliceAI	SumBestD&A	3125	3125
+SpliceFinder	ArithmPaired	3125	3125
+SpliceFinder	GeomPaired	3125	3125
+SpliceFinder	MaxAcceptor	3125	3109
+SpliceFinder	MaxDonor	3125	3115
+SpliceFinder	SumAllAcceptors	3125	3125
+SpliceFinder	SumAllD&As	3125	3125
+SpliceFinder	SumAllDonors	3125	3125
+SpliceFinder	SumBestD&A	3125	3121
+SpliceTransformer	ArithmPaired	3125	3125
+SpliceTransformer	GeomPaired	3125	3125
+SpliceTransformer	MaxAcceptor	3125	3125
+SpliceTransformer	MaxDonor	3125	3125
+SpliceTransformer	SumAllAcceptors	3125	3125
+SpliceTransformer	SumAllD&As	3125	3125
+SpliceTransformer	SumAllDonors	3125	3125
+SpliceTransformer	SumBestD&A	3125	3125
+Spliceator	ArithmPaired	3125	3123
+Spliceator	GeomPaired	3125	3125
+Spliceator	MaxAcceptor	3125	3119
+Spliceator	MaxDonor	3125	2893
+Spliceator	SumAllAcceptors	3125	3125
+Spliceator	SumAllD&As	3125	3125
+Spliceator	SumAllDonors	3125	3125
+Spliceator	SumBestD&A	3125	3123

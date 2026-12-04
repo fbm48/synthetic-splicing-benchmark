@@ -1,0 +1,157 @@
+Panel	Predictor	Predictor_pretty	Method	Method_pretty	Rank_within_predictor	AUC
+Mean ROC-AUC	AlphaGenome (Raw)	AlphaGenome (Raw)	GeomPaired	GeomPaired	1	0.9615987211590515
+Mean ROC-AUC	AlphaGenome (Raw)	AlphaGenome (Raw)	ArithmPaired	ArithmPaired	2	0.9595065960177002
+Mean ROC-AUC	AlphaGenome (Raw)	AlphaGenome (Raw)	SumBestD&A	SumMaxD&A	3	0.9592399303911584
+Mean ROC-AUC	AlphaGenome (Usage)	AlphaGenome (Usage)	GeomPaired	GeomPaired	1	0.959068638255348
+Mean ROC-AUC	AlphaGenome (Usage)	AlphaGenome (Usage)	MaxAcceptor	MaxAcceptor	2	0.9157586221786107
+Mean ROC-AUC	AlphaGenome (Usage)	AlphaGenome (Usage)	SumAllD&As	SumAllD&As	3	0.9084222416082116
+Mean ROC-AUC	GeneSplicer	GeneSplicer	SumAllDonors	SumAllDonors	1	0.6979473481593574
+Mean ROC-AUC	GeneSplicer	GeneSplicer	SumAllD&As	SumAllD&As	2	0.6951789836456648
+Mean ROC-AUC	GeneSplicer	GeneSplicer	ArithmPaired	ArithmPaired	3	0.6918642401118487
+Mean ROC-AUC	MaxEntScan	MaxEntScan	MaxDonor	MaxDonor	1	0.7521127092814979
+Mean ROC-AUC	MaxEntScan	MaxEntScan	ArithmPaired	ArithmPaired	2	0.7386393260713442
+Mean ROC-AUC	MaxEntScan	MaxEntScan	GeomPaired	GeomPaired	3	0.7366917865158152
+Mean ROC-AUC	NNSplice	NNSplice	ArithmPaired	ArithmPaired	1	0.7042709710389311
+Mean ROC-AUC	NNSplice	NNSplice	GeomPaired	GeomPaired	2	0.7012452568406969
+Mean ROC-AUC	NNSplice	NNSplice	MaxDonor	MaxDonor	3	0.6645581369482733
+Mean ROC-AUC	OpenspliceAI	OpenSpliceAI	GeomPaired	GeomPaired	1	0.9113465113915725
+Mean ROC-AUC	OpenspliceAI	OpenSpliceAI	SumAllAcceptors	SumAllAcceptors	2	0.8855714161243778
+Mean ROC-AUC	OpenspliceAI	OpenSpliceAI	MaxAcceptor	MaxAcceptor	3	0.873668432058526
+Mean ROC-AUC	PSSM	PSSM	ArithmPaired	ArithmPaired	1	0.73391941933043
+Mean ROC-AUC	PSSM	PSSM	GeomPaired	GeomPaired	2	0.7298344884183254
+Mean ROC-AUC	PSSM	PSSM	MaxDonor	MaxDonor	3	0.690227096593384
+Mean ROC-AUC	Pangolin (Raw)	Pangolin (Raw)	GeomPaired	GeomPaired	1	0.9595315306230962
+Mean ROC-AUC	Pangolin (Raw)	Pangolin (Raw)	SumAllD&As	SumAllD&As	2	0.9498547385800977
+Mean ROC-AUC	Pangolin (Raw)	Pangolin (Raw)	SumAllAcceptors	SumAllAcceptors	3	0.9462409416439009
+Mean ROC-AUC	Pangolin (Usage)	Pangolin (Usage)	GeomPaired	GeomPaired	1	0.9512220324683879
+Mean ROC-AUC	Pangolin (Usage)	Pangolin (Usage)	MaxAcceptor	MaxAcceptor	2	0.9326443479736242
+Mean ROC-AUC	Pangolin (Usage)	Pangolin (Usage)	SumAllD&As	SumAllD&As	3	0.93067647707656
+Mean ROC-AUC	SpliceAI	SpliceAI	GeomPaired	GeomPaired	1	0.9212294547366275
+Mean ROC-AUC	SpliceAI	SpliceAI	ArithmPaired	ArithmPaired	2	0.8989662933841577
+Mean ROC-AUC	SpliceAI	SpliceAI	MaxAcceptor	MaxAcceptor	3	0.8914424194639363
+Mean ROC-AUC	SpliceFinder	SpliceFinder	ArithmPaired	ArithmPaired	1	0.7056734999365994
+Mean ROC-AUC	SpliceFinder	SpliceFinder	GeomPaired	GeomPaired	2	0.701791842557398
+Mean ROC-AUC	SpliceFinder	SpliceFinder	SumAllDonors	SumAllDonors	3	0.5872411649013686
+Mean ROC-AUC	SpliceTransformer	SpliceTransformer	ArithmPaired	ArithmPaired	1	0.9544666129097893
+Mean ROC-AUC	SpliceTransformer	SpliceTransformer	SumBestD&A	SumMaxD&A	2	0.9544639543667933
+Mean ROC-AUC	SpliceTransformer	SpliceTransformer	MaxDonor	MaxDonor	3	0.952597326974844
+Mean ROC-AUC	Spliceator	Spliceator	ArithmPaired	ArithmPaired	1	0.7312354875690493
+Mean ROC-AUC	Spliceator	Spliceator	GeomPaired	GeomPaired	2	0.7288906171496646
+Mean ROC-AUC	Spliceator	Spliceator	SumBestD&A	SumMaxD&A	3	0.6672616222882511
+Splicing > 0.3	AlphaGenome (Raw)	AlphaGenome (Raw)	GeomPaired	GeomPaired	1	0.9636688430919763
+Splicing > 0.3	AlphaGenome (Raw)	AlphaGenome (Raw)	ArithmPaired	ArithmPaired	2	0.9595929731961501
+Splicing > 0.3	AlphaGenome (Raw)	AlphaGenome (Raw)	SumBestD&A	SumMaxD&A	3	0.9591510488959154
+Splicing > 0.3	AlphaGenome (Usage)	AlphaGenome (Usage)	GeomPaired	GeomPaired	1	0.9603984995321412
+Splicing > 0.3	AlphaGenome (Usage)	AlphaGenome (Usage)	MaxAcceptor	MaxAcceptor	2	0.9129751464263263
+Splicing > 0.3	AlphaGenome (Usage)	AlphaGenome (Usage)	SumAllD&As	SumAllD&As	3	0.8970414931646967
+Splicing > 0.3	GeneSplicer	GeneSplicer	SumAllD&As	SumAllD&As	1	0.681042692377117
+Splicing > 0.3	GeneSplicer	GeneSplicer	SumAllDonors	SumAllDonors	2	0.6783102308587647
+Splicing > 0.3	GeneSplicer	GeneSplicer	ArithmPaired	ArithmPaired	3	0.6745564677592363
+Splicing > 0.3	MaxEntScan	MaxEntScan	MaxDonor	MaxDonor	1	0.7362287674046595
+Splicing > 0.3	MaxEntScan	MaxEntScan	ArithmPaired	ArithmPaired	2	0.7236219949666275
+Splicing > 0.3	MaxEntScan	MaxEntScan	GeomPaired	GeomPaired	3	0.7219642601502543
+Splicing > 0.3	NNSplice	NNSplice	ArithmPaired	ArithmPaired	1	0.6984333472342386
+Splicing > 0.3	NNSplice	NNSplice	GeomPaired	GeomPaired	2	0.6955675822591253
+Splicing > 0.3	NNSplice	NNSplice	MaxDonor	MaxDonor	3	0.6636312899002662
+Splicing > 0.3	OpenspliceAI	OpenSpliceAI	GeomPaired	GeomPaired	1	0.9071403970679464
+Splicing > 0.3	OpenspliceAI	OpenSpliceAI	SumAllAcceptors	SumAllAcceptors	2	0.8780916546849162
+Splicing > 0.3	OpenspliceAI	OpenSpliceAI	MaxAcceptor	MaxAcceptor	3	0.8625024119107936
+Splicing > 0.3	PSSM	PSSM	ArithmPaired	ArithmPaired	1	0.7180481469263439
+Splicing > 0.3	PSSM	PSSM	GeomPaired	GeomPaired	2	0.7141247720355282
+Splicing > 0.3	PSSM	PSSM	MaxDonor	MaxDonor	3	0.6708177466840117
+Splicing > 0.3	Pangolin (Raw)	Pangolin (Raw)	GeomPaired	GeomPaired	1	0.9618565385086196
+Splicing > 0.3	Pangolin (Raw)	Pangolin (Raw)	SumAllD&As	SumAllD&As	2	0.9522265308112526
+Splicing > 0.3	Pangolin (Raw)	Pangolin (Raw)	SumAllAcceptors	SumAllAcceptors	3	0.9486071085494717
+Splicing > 0.3	Pangolin (Usage)	Pangolin (Usage)	GeomPaired	GeomPaired	1	0.9515615695989278
+Splicing > 0.3	Pangolin (Usage)	Pangolin (Usage)	MaxAcceptor	MaxAcceptor	2	0.930851295585114
+Splicing > 0.3	Pangolin (Usage)	Pangolin (Usage)	SumAllD&As	SumAllD&As	3	0.9239713848828693
+Splicing > 0.3	SpliceAI	SpliceAI	GeomPaired	GeomPaired	1	0.91737467918993
+Splicing > 0.3	SpliceAI	SpliceAI	ArithmPaired	ArithmPaired	2	0.8903280821107799
+Splicing > 0.3	SpliceAI	SpliceAI	MaxAcceptor	MaxAcceptor	3	0.8762663828392288
+Splicing > 0.3	SpliceFinder	SpliceFinder	ArithmPaired	ArithmPaired	1	0.7016419666253789
+Splicing > 0.3	SpliceFinder	SpliceFinder	GeomPaired	GeomPaired	2	0.6975650593485663
+Splicing > 0.3	SpliceFinder	SpliceFinder	SumAllDonors	SumAllDonors	3	0.5691881248923717
+Splicing > 0.3	SpliceTransformer	SpliceTransformer	ArithmPaired	ArithmPaired	1	0.9574113609816114
+Splicing > 0.3	SpliceTransformer	SpliceTransformer	SumBestD&A	SumMaxD&A	2	0.9573584545513016
+Splicing > 0.3	SpliceTransformer	SpliceTransformer	MaxDonor	MaxDonor	3	0.9549828520922937
+Splicing > 0.3	Spliceator	Spliceator	ArithmPaired	ArithmPaired	1	0.7230918932825432
+Splicing > 0.3	Spliceator	Spliceator	GeomPaired	GeomPaired	2	0.7206405620115233
+Splicing > 0.3	Spliceator	Spliceator	SumBestD&A	SumMaxD&A	3	0.6571336540915343
+Splicing > 0.1	AlphaGenome (Raw)	AlphaGenome (Raw)	GeomPaired	GeomPaired	1	0.9579265720570068
+Splicing > 0.1	AlphaGenome (Raw)	AlphaGenome (Raw)	ArithmPaired	ArithmPaired	2	0.9521651478173218
+Splicing > 0.1	AlphaGenome (Raw)	AlphaGenome (Raw)	SumBestD&A	SumMaxD&A	3	0.9492270850966503
+Splicing > 0.1	AlphaGenome (Usage)	AlphaGenome (Usage)	GeomPaired	GeomPaired	1	0.9576252674078761
+Splicing > 0.1	AlphaGenome (Usage)	AlphaGenome (Usage)	MaxAcceptor	MaxAcceptor	2	0.8947234708104274
+Splicing > 0.1	AlphaGenome (Usage)	AlphaGenome (Usage)	SumAllD&As	SumAllD&As	3	0.8696895055590708
+Splicing > 0.1	GeneSplicer	GeneSplicer	SumAllDonors	SumAllDonors	1	0.673056037186472
+Splicing > 0.1	GeneSplicer	GeneSplicer	SumAllD&As	SumAllD&As	2	0.6723072266550527
+Splicing > 0.1	GeneSplicer	GeneSplicer	ArithmPaired	ArithmPaired	3	0.6586430608169739
+Splicing > 0.1	MaxEntScan	MaxEntScan	MaxDonor	MaxDonor	1	0.7244099907143385
+Splicing > 0.1	MaxEntScan	MaxEntScan	ArithmPaired	ArithmPaired	2	0.7038165027295462
+Splicing > 0.1	MaxEntScan	MaxEntScan	GeomPaired	GeomPaired	3	0.7019812835030226
+Splicing > 0.1	NNSplice	NNSplice	ArithmPaired	ArithmPaired	1	0.7067165599774295
+Splicing > 0.1	NNSplice	NNSplice	GeomPaired	GeomPaired	2	0.7039705789705789
+Splicing > 0.1	NNSplice	NNSplice	MaxDonor	MaxDonor	3	0.6542813336291597
+Splicing > 0.1	OpenspliceAI	OpenSpliceAI	GeomPaired	GeomPaired	1	0.8961224830790049
+Splicing > 0.1	OpenspliceAI	OpenSpliceAI	SumAllAcceptors	SumAllAcceptors	2	0.8472991462121897
+Splicing > 0.1	OpenspliceAI	OpenSpliceAI	MaxAcceptor	MaxAcceptor	3	0.8199040481649178
+Splicing > 0.1	PSSM	PSSM	ArithmPaired	ArithmPaired	1	0.7003713579800536
+Splicing > 0.1	PSSM	PSSM	GeomPaired	GeomPaired	2	0.6969621643534687
+Splicing > 0.1	PSSM	PSSM	MaxDonor	MaxDonor	3	0.6523944132639784
+Splicing > 0.1	Pangolin (Raw)	Pangolin (Raw)	GeomPaired	GeomPaired	1	0.9558889993672602
+Splicing > 0.1	Pangolin (Raw)	Pangolin (Raw)	SumAllD&As	SumAllD&As	2	0.9309139254791429
+Splicing > 0.1	Pangolin (Raw)	Pangolin (Raw)	SumAllAcceptors	SumAllAcceptors	3	0.928089536785189
+Splicing > 0.1	Pangolin (Usage)	Pangolin (Usage)	GeomPaired	GeomPaired	1	0.9422022356804965
+Splicing > 0.1	Pangolin (Usage)	Pangolin (Usage)	MaxAcceptor	MaxAcceptor	2	0.9085632835632835
+Splicing > 0.1	Pangolin (Usage)	Pangolin (Usage)	SumAllD&As	SumAllD&As	3	0.8860369947326469
+Splicing > 0.1	SpliceAI	SpliceAI	GeomPaired	GeomPaired	1	0.8815893272415012
+Splicing > 0.1	SpliceAI	SpliceAI	MaxAcceptor	MaxAcceptor	2	0.8388369366630236
+Splicing > 0.1	SpliceAI	SpliceAI	ArithmPaired	ArithmPaired	3	0.8280721432895346
+Splicing > 0.1	SpliceFinder	SpliceFinder	ArithmPaired	ArithmPaired	1	0.675826328000241
+Splicing > 0.1	SpliceFinder	SpliceFinder	GeomPaired	GeomPaired	2	0.6722914766393027
+Splicing > 0.1	SpliceFinder	SpliceFinder	SumAllDonors	SumAllDonors	3	0.5593179832310267
+Splicing > 0.1	SpliceTransformer	SpliceTransformer	ArithmPaired	ArithmPaired	1	0.9495800908844387
+Splicing > 0.1	SpliceTransformer	SpliceTransformer	SumBestD&A	SumMaxD&A	2	0.9495581778190474
+Splicing > 0.1	SpliceTransformer	SpliceTransformer	MaxDonor	MaxDonor	3	0.9451406407928147
+Splicing > 0.1	Spliceator	Spliceator	ArithmPaired	ArithmPaired	1	0.7034641817250513
+Splicing > 0.1	Spliceator	Spliceator	GeomPaired	GeomPaired	2	0.7009476031215162
+Splicing > 0.1	Spliceator	Spliceator	SumBestD&A	SumMaxD&A	3	0.6380006108266978
+Splicing > 0	AlphaGenome (Raw)	AlphaGenome (Raw)	GeomPaired	GeomPaired	1	0.7630809955068423
+Splicing > 0	AlphaGenome (Raw)	AlphaGenome (Raw)	ArithmPaired	ArithmPaired	2	0.74538907438073
+Splicing > 0	AlphaGenome (Raw)	AlphaGenome (Raw)	SumBestD&A	SumMaxD&A	3	0.7452047811945435
+Splicing > 0	AlphaGenome (Usage)	AlphaGenome (Usage)	GeomPaired	GeomPaired	1	0.7465202299978964
+Splicing > 0	AlphaGenome (Usage)	AlphaGenome (Usage)	MaxAcceptor	MaxAcceptor	2	0.706130130767253
+Splicing > 0	AlphaGenome (Usage)	AlphaGenome (Usage)	SumAllD&As	SumAllD&As	3	0.6814424852430603
+Splicing > 0	GeneSplicer	GeneSplicer	SumAllDonors	SumAllDonors	1	0.60814616337546
+Splicing > 0	GeneSplicer	GeneSplicer	SumAllD&As	SumAllD&As	2	0.6075822711752871
+Splicing > 0	GeneSplicer	GeneSplicer	ArithmPaired	ArithmPaired	3	0.5896022233849174
+Splicing > 0	MaxEntScan	MaxEntScan	MaxDonor	MaxDonor	1	0.6433081795608968
+Splicing > 0	MaxEntScan	MaxEntScan	ArithmPaired	ArithmPaired	2	0.6178494243759652
+Splicing > 0	MaxEntScan	MaxEntScan	GeomPaired	GeomPaired	3	0.6163564248200669
+Splicing > 0	NNSplice	NNSplice	ArithmPaired	ArithmPaired	1	0.6352959209175464
+Splicing > 0	NNSplice	NNSplice	GeomPaired	GeomPaired	2	0.633573453870067
+Splicing > 0	NNSplice	NNSplice	MaxDonor	MaxDonor	3	0.5836783211879628
+Splicing > 0	OpenspliceAI	OpenSpliceAI	GeomPaired	GeomPaired	1	0.7256977969322825
+Splicing > 0	OpenspliceAI	OpenSpliceAI	SumAllAcceptors	SumAllAcceptors	2	0.6780822810641898
+Splicing > 0	OpenspliceAI	OpenSpliceAI	MaxAcceptor	MaxAcceptor	3	0.6509502785973581
+Splicing > 0	PSSM	PSSM	ArithmPaired	ArithmPaired	1	0.6234838514219343
+Splicing > 0	PSSM	PSSM	GeomPaired	GeomPaired	2	0.6216950837769855
+Splicing > 0	PSSM	PSSM	MaxDonor	MaxDonor	3	0.5915422462912121
+Splicing > 0	Pangolin (Raw)	Pangolin (Raw)	GeomPaired	GeomPaired	1	0.7536467576086117
+Splicing > 0	Pangolin (Raw)	Pangolin (Raw)	MaxAcceptor	MaxAcceptor	2	0.7222189259213311
+Splicing > 0	Pangolin (Raw)	Pangolin (Raw)	SumAllD&As	SumAllD&As	3	0.7106116016606164
+Splicing > 0	Pangolin (Usage)	Pangolin (Usage)	GeomPaired	GeomPaired	1	0.7466858691176761
+Splicing > 0	Pangolin (Usage)	Pangolin (Usage)	MaxAcceptor	MaxAcceptor	2	0.7109159101656122
+Splicing > 0	Pangolin (Usage)	Pangolin (Usage)	SumAllAcceptors	SumAllAcceptors	3	0.6678569309520855
+Splicing > 0	SpliceAI	SpliceAI	GeomPaired	GeomPaired	1	0.6809152269323365
+Splicing > 0	SpliceAI	SpliceAI	MaxAcceptor	MaxAcceptor	2	0.6588728628732836
+Splicing > 0	SpliceAI	SpliceAI	SumAllAcceptors	SumAllAcceptors	3	0.6523349497194249
+Splicing > 0	SpliceFinder	SpliceFinder	ArithmPaired	ArithmPaired	1	0.5779793915268286
+Splicing > 0	SpliceFinder	SpliceFinder	GeomPaired	GeomPaired	2	0.5766807988075782
+Splicing > 0	SpliceFinder	SpliceFinder	MaxAcceptor	MaxAcceptor	3	0.54084049379786
+Splicing > 0	SpliceTransformer	SpliceTransformer	SumBestD&A	SumMaxD&A	1	0.7612225560476034
+Splicing > 0	SpliceTransformer	SpliceTransformer	ArithmPaired	ArithmPaired	2	0.7606993431970642
+Splicing > 0	SpliceTransformer	SpliceTransformer	MaxDonor	MaxDonor	3	0.7571186614381341
+Splicing > 0	Spliceator	Spliceator	ArithmPaired	ArithmPaired	1	0.6186785189660163
+Splicing > 0	Spliceator	Spliceator	GeomPaired	GeomPaired	2	0.6170949460515409
+Splicing > 0	Spliceator	Spliceator	SumBestD&A	SumMaxD&A	3	0.5770084810825292
