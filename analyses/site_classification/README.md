@@ -129,3 +129,24 @@ The launcher verifies the archived input audits and the 52 predictor–threshold
 combinations per site. Counts, predictor names, status and score direction
 must match exactly. PR-AUC and prevalence use absolute tolerance of 1e-12.
 For the PR-AUC-to-prevalence ratio the tolerance is scaled by prevalence.
+
+## Supplementary Figure 7C — PR-AUC across usage thresholds in GFP DoE
+
+The shared Figure 3B sweep also generates the GFP DoE panels. The DoE launcher
+uses the same 189-construct input tables as Supplementary Figures 7A and 7B.
+It adds motif and coordinate validation while retaining the same positive
+class definition, validity rules, PRROC integral and figure layout.
+Each predictor's mean PR-AUC is computed over its own valid thresholds.
+
+From the repository root, using the same dependencies as Figure 3B:
+
+```bash
+run_dir=$(mktemp -d)
+bash analyses/site_classification/reproduce_suppl_figure7c.sh "$run_dir/doe"
+```
+
+The launcher checks the input hashes and generates one PNG, PDF and TIFF per
+site. The verifier checks 1,300 predictor–threshold rows per site, both input
+audits, the 13-row predictor summaries and the combined 26-row summary against
+the archived DoE outputs. Numeric checks use the same tolerance rules as Figure
+3B.

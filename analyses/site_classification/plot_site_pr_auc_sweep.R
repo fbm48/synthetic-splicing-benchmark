@@ -76,18 +76,37 @@ method_colors <- c(
 threshold_grid <- seq(0, 0.99, by = 0.01)
 fixed_thresholds <- c(0, 0.01, 0.02, 0.05, 0.10, 0.25, 0.50)
 
+args <- if (interactive()) character() else commandArgs(trailingOnly = TRUE)
+doe <- identical(args, "--doe")
+if (length(args) && !doe)
+    stop("Usage: Rscript plot_site_pr_auc_sweep.R [--doe]", call. = FALSE)
+
+dataset_tag <- if (doe) "MOH194_" else ""
+
 analyses <- list(
     Donor = list(
         site = "Donor",
-        input_filename = "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv",
+        input_filename = if (doe) {
+            "Donor_merged_splicing_with_donor_GT.ONLYGT_pos21-977_reads50_GTshift.no_GFP02.47.tsv"
+        } else {
+            "Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv"
+        },
         column_prefix = "Donor_",
-        output_stub = "PR_AUC_vs_threshold_DonorPredictors_WITH_PANGOLIN"
+        motif_column = if (doe) "Donor_GT",
+        position_range = if (doe) c(21L, 977L),
+        output_stub = paste0("PR_AUC_vs_threshold_", dataset_tag, "DonorPredictors_WITH_PANGOLIN")
     ),
     Acceptor = list(
         site = "Acceptor",
-        input_filename = "Acceptor_merged_splicing_with_acceptor_AG.BESTBC_ONLYAG_pos71-1027_reads50_AGshift.tsv",
+        input_filename = if (doe) {
+            "Acceptor_merged_splicing_with_acceptor_AG.ONLYAG_pos71-1027_reads50_AGshift.no_GFP02.47.tsv"
+        } else {
+            "Acceptor_merged_splicing_with_acceptor_AG.BESTBC_ONLYAG_pos71-1027_reads50_AGshift.tsv"
+        },
         column_prefix = "Acceptor_",
-        output_stub = "PR_AUC_vs_threshold_AcceptorPredictors_WITH_PANGOLIN"
+        motif_column = if (doe) "Acceptor_AG",
+        position_range = if (doe) c(71L, 1027L),
+        output_stub = paste0("PR_AUC_vs_threshold_", dataset_tag, "AcceptorPredictors_WITH_PANGOLIN")
     )
 )
 
@@ -295,7 +314,9 @@ run_site_analysis <- function(config) {
         name_repair = "check_unique"
     )
 
-    required_columns <- c("Sample", "Position", "Splicing", predictors)
+    if (doe && (nrow(readr::problems(df_raw)) || !nrow(df_raw)))
+        stop(site, ": expected a nonempty, well-formed GFP DoE input", call. = FALSE)
+    required_columns <- c("Sample", "Position", "Splicing", config$motif_column, predictors)
     missing_columns <- setdiff(required_columns, names(df_raw))
 
     if (length(missing_columns) > 0L) {
@@ -304,6 +325,12 @@ run_site_analysis <- function(config) {
             paste(missing_columns, collapse = ", "),
             call. = FALSE
         )
+    }
+
+    if (doe) {
+        motif <- df_raw[[config$motif_column]]
+        if (anyNA(motif) || any(motif != "YES"))
+            stop(site, ": expected ", config$motif_column, " = YES for all rows", call. = FALSE)
     }
 
     df <- df_raw %>%
@@ -324,6 +351,10 @@ run_site_analysis <- function(config) {
     if (any(is.na(df$Position)) || any(df$Position %% 1 != 0)) {
         stop(site, ": Position must contain non-missing integers", call. = FALSE)
     }
+
+    if (doe && any(df$Position < config$position_range[1] |
+                   df$Position > config$position_range[2]))
+        stop(site, ": positions outside the GFP DoE evaluation range", call. = FALSE)
 
     if (any(is.na(df$Splicing))) {
         stop(site, ": missing observed site-usage values detected", call. = FALSE)
@@ -508,6 +539,7 @@ run_site_analysis <- function(config) {
         Data_driven_reversal = FALSE
     )
 
+    if (doe) input_audit <- add_column(input_audit, Dataset = "MOH194", .after = "Site_type")
     readr::write_tsv(
         input_audit,
         paste0(output_prefix, "_input_audit.tsv")
@@ -644,21 +676,24 @@ run_site_analysis <- function(config) {
 all_results <- purrr::map(analyses, run_site_analysis)
 
 combined_summary <- purrr::map_dfr(all_results, "summary")
+combined_stem <- paste0("PR_AUC_continuous_", dataset_tag, "Donor_Acceptor_WITH_PANGOLIN")
+combined_summary_file <- paste0(combined_stem, "_combined_summary.tsv")
 
 readr::write_tsv(
     combined_summary,
-    "PR_AUC_continuous_Donor_Acceptor_WITH_PANGOLIN_combined_summary.tsv",
+    combined_summary_file,
     na = "NA"
 )
 
 cat("\n============================================================\n")
 cat("PASS: DONOR + ACCEPTOR CONTINUOUS PR-AUC PIPELINE COMPLETE\n")
 cat("Thresholds: 0.00 to 0.99 by 0.01\n")
-cat("Combined summary: PR_AUC_continuous_Donor_Acceptor_WITH_PANGOLIN_combined_summary.tsv\n")
+cat("Combined summary: ", combined_summary_file, "\n", sep = "")
 cat("============================================================\n")
 
 writeLines(c(
-    "Inputs: Donor_merged_splicing_with_donor_GT.BESTBC_ONLYGT_pos21-977_reads50_GTshift.tsv and Acceptor_merged_splicing_with_acceptor_AG.BESTBC_ONLYAG_pos71-1027_reads50_AGshift.tsv.",
+    if (doe) "Dataset: GFP DoE (MOH194), 50-read cutoff, GFP02.47 excluded.",
+    paste0("Inputs: ", analyses$Donor$input_filename, " and ", analyses$Acceptor$input_filename, "."),
     "Position-level outcome: observed donor/acceptor site usage; strict positive class Splicing > threshold.",
     "100 thresholds from 0.00 through 0.99 in increments of 0.01, for thirteen predictor outputs per site type.",
     "PRROC::pr.curve auc.integral calculation and original validity rules are unchanged.",
@@ -671,4 +706,4 @@ writeLines(c(
     "Means are descriptive summaries over changing positive-class definitions, not PR-AUC of a single pooled classifier.",
     "Original colours and 8x6-inch no-legend figures are retained; Pangolin Raw #222222 and Usage #117733 match the previous plots.",
     "Per-site figures and tables are saved alongside each resolved input; the combined summary and these notes use the current working directory."
-), "PR_AUC_continuous_Donor_Acceptor_WITH_PANGOLIN_Analysis_notes.txt")
+), paste0(combined_stem, "_Analysis_notes.txt"))
