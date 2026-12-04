@@ -3,11 +3,10 @@ Comprehensive benchmarking of splice-site prediction methods and sequence determ
 
 ## Available reproduction workflows
 
-This index lists the reproduction workflows currently available in this repository.
-Each linked README describes the required inputs, commands and outputs.
-Some workflows start from archived scores or fitted outputs. The figure
-workflows reproduce computational panels or components. Manual schematics
-and panel assembly are part of the manuscript figures.
+The figure index links to the required inputs, commands and expected outputs.
+Some workflows start from archived scores or fitted model outputs. The linked
+scripts generate the computational panels and their source tables. The manuscript
+figures also include manual schematics and assembled panels.
 
 ### Main figures
 
@@ -16,8 +15,8 @@ and panel assembly are part of the manuscript figures.
 | 1B | GFP023 donor and acceptor score tracks and their Pearson ranking in the GFP DoE library. Region shading was added during manual assembly. | [GFP023 score tracks](analyses/gfp023_score_tracks/README.md) |
 | 2A | Distribution of predictor scores across observed splice-site usage bins | [Score distributions](analyses/site_score_distributions/README.md) |
 | 2B | Pearson correlations with measured usage and between predictors | [Score correlations](analyses/site_score_correlations/README.md) |
-| 3A; Supplementary 4B | Precision–recall curves at four usage cutoffs. Figure 3A uses the curves at 0.05 and 0.50 | [Splice-site classification](analyses/site_classification/README.md) |
-| 3B | Splice-site PR-AUC across observed usage thresholds from 0.00 to 0.99 | [Splice-site classification](analyses/site_classification/README.md) |
+| 3A; Supplementary 4B | Precision–recall curves at four usage cutoffs. Figure 3A uses the curves at 0.05 and 0.50 | [Precision–recall curves](analyses/site_classification/README.md#figure-3a-and-supplementary-figure-4b--precisionrecall-curves) |
+| 3B | Splice-site PR-AUC across observed usage thresholds from 0.00 to 0.99 | [PR-AUC sweep](analyses/site_classification/README.md#figure-3b--pr-auc-across-splice-site-usage-thresholds) |
 | 4 | Donor and acceptor GAM calibration panels rendered from saved probability grids | [GFP_optimized GAM calibration](analyses/gam_calibration/figure4/README.md) |
 | 5B | Constructs ranked by the highest-Kendall-tau aggregation strategy per predictor | [Construct ranking](analyses/construct_aggregation/figure5b/README.md) |
 | 5C; Supplementary 22 | Top-three aggregation strategies by construct-level ROC-AUC. Figure 5C shows two of the four panels | [Top-three aggregation strategies](analyses/construct_aggregation/figure5c/README.md) |
@@ -37,12 +36,12 @@ prioritisation analyses.
 | 2 | Input context sensitivity for OpenSpliceAI and AlphaGenome | [Context sensitivity](analyses/context_sensitivity/README.md) |
 | 3C | Donor and acceptor predictor score distributions across four observed usage categories in GFP DoE | [GFP DoE score distributions](analyses/doe_site_score_distributions/README.md) |
 | 3D | Pearson correlations with measured splice-site usage and between predictors in GFP DoE | [GFP DoE score correlations](analyses/doe_site_score_correlations/README.md) |
-| 4A | Splice-site ROC curves at four observed usage cutoffs | [Splice-site classification](analyses/site_classification/README.md) |
+| 4A | Splice-site ROC curves at four observed usage cutoffs | [ROC curves](analyses/site_classification/README.md#supplementary-figure-4a) |
 | 5 | Sensitivity to minimum read coverage (20, 50 and 100 reads) | [Read-depth sensitivity](analyses/read_depth_sensitivity/README.md) |
 | 6 | Real flanking sequence versus N padding for AlphaGenome and SpliceTransformer | [Flank sensitivity](analyses/flank_sensitivity/README.md) |
-| 7A | Donor and acceptor ROC curves at four observed usage thresholds in GFP DoE | [Splice-site classification](analyses/site_classification/README.md#supplementary-figure-7a--roc-curves-in-gfp-doe) |
-| 7B | Donor and acceptor precision–recall curves at four observed usage thresholds in GFP DoE | [Splice-site classification](analyses/site_classification/README.md#supplementary-figure-7b--precisionrecall-curves-in-gfp-doe) |
-| 7C | Donor and acceptor PR-AUC across 100 observed usage thresholds in GFP DoE | [Splice-site classification](analyses/site_classification/README.md#supplementary-figure-7c--pr-auc-across-usage-thresholds-in-gfp-doe) |
+| 7A | Donor and acceptor ROC curves at four observed usage thresholds in GFP DoE | [GFP DoE ROC curves](analyses/site_classification/README.md#supplementary-figure-7a--roc-curves-in-gfp-doe) |
+| 7B | Donor and acceptor precision–recall curves at four observed usage thresholds in GFP DoE | [GFP DoE precision–recall curves](analyses/site_classification/README.md#supplementary-figure-7b--precisionrecall-curves-in-gfp-doe) |
+| 7C | Donor and acceptor PR-AUC across 100 observed usage thresholds in GFP DoE | [GFP DoE PR-AUC sweep](analyses/site_classification/README.md#supplementary-figure-7c--pr-auc-across-usage-thresholds-in-gfp-doe) |
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
 | 18 and Additional file 2 | Construct-grouped cross-validation of reference score cutoffs and the source workbook export | [Reference score cutoffs](analyses/reference_cutoffs/README.md) |
@@ -51,6 +50,17 @@ prioritisation analyses.
 | 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
 | 25 | Observed splicing among the 25 lowest-scoring GFP constructs | [Top-25 construct prioritisation](analyses/construct_aggregation/suppl_figure25/README.md) |
 | 26A–C | AlphaGenome (Raw) saturation mutagenesis score plots for GFP413, with sequence logos in panel A | [Supplementary Figure 26 score components](analyses/gfp413_mutagenesis/alphagenome/README.md) and [shared logos](analyses/gfp413_mutagenesis/logos/README.md) |
+
+### Shared analyses across GFP libraries
+
+The [splice-site classification workflows](analyses/site_classification/README.md)
+share the calculation and plotting scripts across GFP_optimized and GFP DoE.
+The ROC pair is Supplementary Figures 4A and 7A. The precision–recall pair
+is Figure 3A and Supplementary Figure 4B for GFP_optimized, and Supplementary
+Figure 7B for GFP DoE. The PR-AUC sweep is Figure 3B and Supplementary
+Figure 7C. Each library has its own launch command and archived numerical
+checks. Supplementary Figures 3C–D and 7A–C use the 189-construct GFP DoE
+position tables.
 
 ### Predictor scoring and library inputs
 
