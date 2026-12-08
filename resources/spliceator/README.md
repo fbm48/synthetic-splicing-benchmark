@@ -11,7 +11,7 @@ constructs and aligns them to the experimental position grids.
 - `Don.combined_output.tsv` and `Acc.combined_output.tsv`, the experimental
   donor and acceptor usage grids.
 
-Download links for the benchmark inputs are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 | File | SHA-256 |
 |---|---|

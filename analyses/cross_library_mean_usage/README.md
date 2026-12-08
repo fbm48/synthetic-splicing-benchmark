@@ -32,6 +32,8 @@ must match exactly. Bin boundaries, median scores and mean usage use a
 tolerance of 1e-12.
 
 The historical fitting script, `fit_mean_usage_bootstrap.R`, is included
-to document how the model curves and intervals were estimated. Use its
-`--help` and the run's saved `run_options.rds` for refitting. The
+to document how the model curves and intervals were estimated. For the verified GFP DoE refit, use
+`--library DoE --mode fit --predictors all --nboot 1000 --seed 20261030 --k 10`
+with the original donor and acceptor inputs listed in the manifest and a new
+output directory. Run the script with `--help` for the input and output arguments. The
 figure launcher uses the saved curves and recomputes the observed bins.

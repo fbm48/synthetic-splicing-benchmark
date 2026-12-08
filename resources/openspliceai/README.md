@@ -11,7 +11,7 @@ This workflow scores the 6,138 GFP constructs with the OpenSpliceAI MANE
 - `Don.combined_output.tsv` and `Acc.combined_output.tsv`, headerless
   experimental grids with sequence ID, 1-based position and observed usage.
 
-Links to the benchmark data are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Score the FASTA
 

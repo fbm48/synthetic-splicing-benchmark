@@ -55,3 +55,14 @@ models, the canonical benchmark tables and the frozen fold assignment table.
 The `--root` and `--analysis-dir` arguments point to the two input trees
 described by `resolve_paths` in the script. The compressed aligned tables in
 this repository are sufficient to run the analysis above.
+
+With the original input trees available, run from the repository root.
+Set the two input variables to the directories containing the archived
+model outputs and analysis tables, respectively.
+
+```bash
+python3 analyses/context_sensitivity/openspliceai/build_OpenSpliceAI_context_tables.py \
+  --root "${MODEL_OUTPUT_ROOT:?Set MODEL_OUTPUT_ROOT}" \
+  --analysis-dir "${ANALYSIS_INPUT_DIR:?Set ANALYSIS_INPUT_DIR}" \
+  --output-dir openspliceai_aligned_inputs
+```

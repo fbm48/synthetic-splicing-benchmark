@@ -14,7 +14,7 @@ HeLa-S3 USAGE scores to donor or acceptor roles.
   To start directly at harmonization, use the archived
   `scores_first_6138.csv.gz`.
 
-Links to the benchmark data are pending. Use Linux, Python 3.11, AlphaGenome
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids. Use Linux, Python 3.11, AlphaGenome
 SDK 0.9.0 and NumPy for scoring or re-export. The usage postprocessor also
 requires pandas. The diagnostic and harmonization scripts use the Python
 standard library.

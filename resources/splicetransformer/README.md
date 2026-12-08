@@ -16,7 +16,7 @@ channels to the experimental position grids.
 
 Use an environment that can run inference with the SpliceTransformer
 checkout and checkpoint. The harmonizer requires Python 3 and NumPy.
-Links for the benchmark data are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Score the FASTA
 

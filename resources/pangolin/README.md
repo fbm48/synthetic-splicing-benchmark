@@ -12,7 +12,7 @@ GFP constructs, then aligns them to the experimental donor and acceptor grids.
 - `Donor_PSSM_Splicing.tsv` and `Acceptor_PSSM_Splicing.tsv`, produced by the
   [PSSM workflow](../pssm/README.md) on the same experimental grids.
 
-Links to the benchmark data are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Score the FASTA
 

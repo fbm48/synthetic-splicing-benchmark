@@ -3,7 +3,7 @@
 # TOP 3 SCORE TYPES PER SPLICING PREDICTOR
 # ALL PANELS SORTED GLOBALLY BY KENDALL TAU-B
 # RED/GREEN TRANSCRIPT COMPOSITION
-# CUTE NAMES + COMMON AXIS LABELS
+# DISPLAY NAMES + COMMON AXIS LABELS
 #################################################################################################################
 
 suppressPackageStartupMessages({

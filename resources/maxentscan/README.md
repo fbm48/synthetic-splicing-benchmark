@@ -14,7 +14,7 @@ Use an empty working directory with these three input files:
   experimental grids with columns for sequence ID, 1-based position and
   measured splice-site usage.
 
-Download links for these inputs are pending. Use Python 3 with Biopython and
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids. Use Python 3 with Biopython and
 the MaxEntScan commands `maxentscan_score5.pl` and `maxentscan_score3.pl` on
 `PATH`. The verified run used Bioconda MaxEntScan version `0_2004.04.21`,
 build `pl5321hdfd78af_4`.

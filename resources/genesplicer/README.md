@@ -15,7 +15,7 @@ Use a fresh working directory containing:
 - `Don.combined_output.tsv` and `Acc.combined_output.tsv`, the headerless
   experimental grids with sequence ID, 1-based position and observed usage.
 
-Use Python 3. Download links for the input data are pending.
+Use Python 3. The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Score the FASTA
 

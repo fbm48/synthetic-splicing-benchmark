@@ -11,7 +11,7 @@ the donor and acceptor probabilities to the experimental position grids.
 - `Don.combined_output.tsv` and `Acc.combined_output.tsv`, the headerless
   experimental grids with sequence ID, 1-based position and observed usage.
 
-Download links for the benchmark inputs are pending. Use the Python environment
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids. Use the Python environment
 with NumPy and a Keras installation that can load the original CNN model.
 
 | File | SHA-256 |

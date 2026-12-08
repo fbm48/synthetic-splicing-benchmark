@@ -1,6 +1,4 @@
-# Run with source("Plot_GFP6138_ACCEPTOR_flagged.R") in R GUI.
-# Complete reproducible analysis and exports. Base R only.
-# First set the working directory to the folder containing your input TSV.
+# Base R. From this directory, run Rscript plot_acceptor_cutoff_example.R INPUT_TSV NEW_OUTPUT_DIR
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) != 0L && length(args) != 2L)
     stop("Usage: Rscript SCRIPT INPUT_TSV NEW_OUTPUT_DIR")

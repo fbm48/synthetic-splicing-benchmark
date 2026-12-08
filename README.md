@@ -52,7 +52,9 @@ prioritisation analyses.
 | 19 | Library-specific score cutoffs for 90% recovery of sites with observed usage >2% | [Cross-library score cutoffs](analyses/cross_library_score_cutoffs/README.md) |
 | 20 | Construct-level Pearson correlations across eight aggregation strategies | [Pearson correlation heatmap](analyses/construct_aggregation/suppl_figure20/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
+| 22 | Four construct-level ROC-AUC panels, including the two shown in Figure 5C | [ROC-AUC panels](analyses/construct_aggregation/figure5c/README.md) |
 | 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
+| 24 | Cumulative construct prioritisation, accompanying Figure 5E | [Cumulative prioritisation](analyses/construct_aggregation/cumulative_prioritisation/README.md) |
 | 25 | Observed splicing among the 25 lowest-scoring GFP constructs | [Top-25 construct prioritisation](analyses/construct_aggregation/suppl_figure25/README.md) |
 | 26A–C | AlphaGenome (Raw) saturation mutagenesis score plots for GFP413, with sequence logos in panel A | [Supplementary Figure 26 score components](analyses/gfp413_mutagenesis/alphagenome/README.md) and [shared logos](analyses/gfp413_mutagenesis/logos/README.md) |
 

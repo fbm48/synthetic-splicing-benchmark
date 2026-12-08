@@ -11,7 +11,7 @@ position grids for 6,138 GFP constructs.
 - `Don.combined_output.tsv` and `Acc.combined_output.tsv`, the experimental
   donor and acceptor position grids.
 
-Download links for these inputs are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Original prediction commands
 

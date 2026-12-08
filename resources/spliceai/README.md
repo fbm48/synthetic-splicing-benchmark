@@ -14,13 +14,12 @@ constructs.
   benchmark run stored this same file as `GFP_6138_seqs.nt11047.out`.
   SHA-256: `3e4b93110900da6cc44fb59b019ee7d532898eb71173e9b170a9a335a9aa468d`.
 
-Download links for the benchmark inputs are pending.
+The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 ## Score the FASTA
 
 Use a Python environment with SpliceAI, NumPy and a Keras backend compatible
-with the five packaged SpliceAI models. The exact package versions used for
-the original prediction run are pending.
+with the five packaged SpliceAI models. The exact package versions for the original prediction run are unconfirmed.
 
 From a working directory containing the reference FASTA, create a headerless
 TSV with the FASTA identifier and the full 1,047-nt sequence on each row.

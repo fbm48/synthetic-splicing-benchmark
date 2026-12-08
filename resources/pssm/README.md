@@ -26,7 +26,7 @@ Use GNU awk and Python 3. Create a working directory containing
 `BC_GFP.fasta` (6,138 constructs) and the experimental grids
 `Don.combined_output.tsv` and `Acc.combined_output.tsv`. Each grid has three
 headerless columns for sequence identifier, position and observed splice-site
-usage. Provide these inputs separately from the repository. Download links are pending.
+usage. The [GFP_optimized input guide](../../data/GFP_optimized/README.md) gives commands to verify the FASTA and decompress both experimental grids.
 
 The reference FASTA SHA-256 is
 `a715d5059e8f0bf3fe5e70ce6532381e01a075a2071e286470a5df0336b22bf4`.

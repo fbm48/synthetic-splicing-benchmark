@@ -50,7 +50,7 @@ if (nrow(df) != 3125L || !setequal(score_columns, expected_columns) || length(sc
     stop("Expected 3125 constructs and 13 predictors x 8 strategies; MaxScore is excluded.")
 
 ###############################################################################
-# CUTE NAMES
+# DISPLAY NAMES
 ###############################################################################
 
 pretty_predictor <- function(x){
