@@ -49,6 +49,7 @@ prioritisation analyses.
 | 14–15 | Donor and acceptor score cutoff examples at 90% recovery of sites with usage >10% | [Score cutoff examples](analyses/score_cutoff_examples/README.md) |
 | 16–17 | Empirical score cutoffs and fractions flagged across usage thresholds and recovery targets | [Score cutoff matrices](analyses/score_cutoff_matrices/README.md) |
 | 18 and Additional file 2 | Construct-grouped cross-validation of reference score cutoffs and the source workbook export | [Reference score cutoffs](analyses/reference_cutoffs/README.md) |
+| 19 | Library-specific score cutoffs for 90% recovery of sites with observed usage >2% | [Cross-library score cutoffs](analyses/cross_library_score_cutoffs/README.md) |
 | 20 | Construct-level Pearson correlations across eight aggregation strategies | [Pearson correlation heatmap](analyses/construct_aggregation/suppl_figure20/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
 | 23 | Effect of aggregation strategy on construct-level ROC-AUC | [Aggregation strategy sensitivity](analyses/construct_aggregation/suppl_figure23/README.md) |
