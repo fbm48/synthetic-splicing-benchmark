@@ -1,0 +1,14 @@
+Predictor	Display_name	N_total	N_evaluated	N_excluded	N_zero_scores	N_distinct_scores
+Donor_Splicetransformer	SpliceTransformer	147014	147014	0	0	146883
+Donor_SpliceAI	SpliceAI	147014	147014	0	0	146902
+Donor_Alphagenome-RAW	AlphaGenome (Raw)	147014	147014	0	0	1385
+Donor_Alphagenome-USAGE	AlphaGenome (Usage)	147014	147014	0	12551	149
+Donor_OpenspliceAI	OpenSpliceAI	147014	147014	0	138171	2288
+Donor_MaxEntScan	MaxEntScan	147014	147014	0	0	810
+Donor_NNSplice	NNSplice	147014	147014	0	0	3293
+Donor_PSSM	PSSM	147014	147014	0	0	898
+Donor_Spliceator	Spliceator	147014	147014	0	0	120259
+Donor_Splicefinder	SpliceFinder	147014	147014	0	0	144206
+Donor_GeneSplicer	GeneSplicer	147014	143889	3125	136344	7508
+Donor_Pangolin-RAW	Pangolin (Raw)	147014	147014	0	12656	48859
+Donor_Pangolin-USAGE	Pangolin (Usage)	147014	147014	0	12656	19904

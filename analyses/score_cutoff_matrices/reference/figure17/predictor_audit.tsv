@@ -1,0 +1,14 @@
+Predictor	Display_name	N_total	N_evaluated	N_excluded	N_zero_scores	N_distinct_scores
+Acceptor_Splicetransformer	SpliceTransformer	229387	229387	0	0	229000
+Acceptor_SpliceAI	SpliceAI	229387	229387	0	0	229054
+Acceptor_Alphagenome-RAW	AlphaGenome (Raw)	229387	229387	0	0	1202
+Acceptor_Alphagenome-USAGE	AlphaGenome (Usage)	229387	229387	0	3165	178
+Acceptor_OpenspliceAI	OpenSpliceAI	229387	229387	0	220242	936
+Acceptor_MaxEntScan	MaxEntScan	229387	229387	0	43	3577
+Acceptor_NNSplice	NNSplice	229387	229387	0	73480	14085
+Acceptor_PSSM	PSSM	229387	229387	0	0	4376
+Acceptor_Spliceator	Spliceator	229387	229387	0	0	199661
+Acceptor_Splicefinder	SpliceFinder	229387	229387	0	0	228538
+Acceptor_GeneSplicer	GeneSplicer	229387	210637	18750	208398	2001
+Acceptor_Pangolin-RAW	Pangolin (Raw)	229387	229387	0	3007	54220
+Acceptor_Pangolin-USAGE	Pangolin (Usage)	229387	229387	0	3007	14456
