@@ -65,3 +65,9 @@ The donor and acceptor PNGs reproduced in R 4.6 matched the final manuscript
 exports byte for byte. The source manifest also matched for that run. When
 running from another location, the manifest records the resolved local source
 paths. Compare its MD5 column to verify the probability grids across locations.
+
+## Supplementary Figures 8–9 and Additional File 1
+
+The [GFP_optimized GAM score guides](score_guides/README.md) generate the
+SpliceTransformer and AlphaGenome (Raw) example guides and the full 13-page
+collection, including the final OpenSpliceAI zoom.
