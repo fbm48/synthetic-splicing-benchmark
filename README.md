@@ -46,6 +46,7 @@ prioritisation analyses.
 | 10–11 | Donor and acceptor GAM comparisons across GFP_optimized and GFP_DOE using saved run outputs | [GAM calibration comparisons](analyses/gam_calibration/README.md) |
 | 12 | Mean observed splice-site usage across shared score bins and construct-bootstrap GAM curves in GFP_optimized, GFP DoE and ORFeome | [Cross-library mean usage](analyses/cross_library_mean_usage/README.md) |
 | 13 | Splice-site score distributions across GFP_optimized, GFP_DOE, ORFeome and mKate | [Four-library score comparison](analyses/four_library_score_comparison/README.md) |
+| 14–15 | Donor and acceptor score cutoff examples at 90% recovery of sites with usage >10% | [Score cutoff examples](analyses/score_cutoff_examples/README.md) |
 | 18 and Additional file 2 | Construct-grouped cross-validation of reference score cutoffs and the source workbook export | [Reference score cutoffs](analyses/reference_cutoffs/README.md) |
 | 20 | Construct-level Pearson correlations across eight aggregation strategies | [Pearson correlation heatmap](analyses/construct_aggregation/suppl_figure20/README.md) |
 | 21 | Construct rankings for the three highest-Kendall-tau combinations per predictor | [Top-three construct rankings](analyses/construct_aggregation/suppl_figure21/README.md) |
